@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO Foods | GO Vikings — Luxury Eat-All-You-Can Buffet</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            850: '#065f46',
+                            950: '#022c22',
+                        },
+                        apple: {
+                            100: '#ecfccb',
+                            400: '#a3e635',
+                            500: '#84cc16',
+                            600: '#65a30d',
+                        },
+                        lavender: {
+                            50: '#faf5ff',
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7e22ce',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-apple-400 selection:text-emerald-950">
+
+    <!-- ==================== 1. STICKY GLASSMORPHIC HEADER / NAVBAR ==================== -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-emerald-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo (Reliable Home Link to GO Foods Hub) -->
+                <a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" title="Return to GO Foods Hub Home" aria-label="GO Foods Hub Home" class="flex items-center gap-2.5 group shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
+                        GO
+                    </div>
+                    <div class="leading-tight">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 tracking-wide uppercase">
+                            GO Foods
+                            <span class="px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold normal-case">Home</span>
+                        </span>
+                        <span class="block text-lg font-extrabold text-slate-900 -mt-0.5">GO <span class="text-lavender-600">Vikings</span></span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold text-slate-600">
+                    <a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">Home</a>
+                    <a href="#stations" class="hover:text-emerald-600 transition-colors">Stations & Menu</a>
+                    <a href="#pricing" class="hover:text-emerald-600 transition-colors">2026 Rates</a>
+                    <a href="#branches" class="hover:text-emerald-600 transition-colors">Branches</a>
+                    <a href="#nutrition" class="hover:text-emerald-600 transition-colors flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-apple-500"></span> Nutrition Guide
+                    </a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#reserve" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md hover:shadow-lg transition-all active:scale-95">
+                        Reserve Table
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-emerald-100 bg-white px-4 py-4 space-y-2 shadow-lg">
+            <a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 hover:bg-emerald-100">
+                <span>🏠 GO Foods Hub Home</span>
+                <span class="text-xs font-extrabold uppercase">Hub ↗</span>
+            </a>
+            <a href="#stations" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Stations & Menu</a>
+            <a href="#pricing" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">2026 Rates & Calculator</a>
+            <a href="#branches" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Branches & Directions</a>
+            <a href="#nutrition" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-emerald-700 hover:bg-emerald-50">Nutrition Guide & Dietitian</a>
+            <a href="#reserve" class="mobile-link block w-full text-center mt-2 px-5 py-3 rounded-xl bg-emerald-600 text-white font-bold shadow">Reserve Table</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-800 text-white">
+        <!-- Decorative Ambient Blobs -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-apple-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-lavender-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-apple-400 text-xs sm:text-sm font-semibold">
+                        <span>👑 Luxury Buffet Experience</span>
+                        <span class="text-white/40">|</span>
+                        <span class="text-lavender-200">Eat Like A Viking</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        GO Vikings <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-apple-400 via-lime-200 to-lavender-200">
+                            Luxury Eat-All-You-Can
+                        </span>
+                        Feast
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-emerald-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Indulge in the Philippines’ grandest celebration buffet across 8+ opulent live stations—featuring fresh Japanese sashimi, slow-roasted carving cuts, chilled seafood, heritage Filipino dishes, artisan gelato, and unlimited beverages.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#reserve" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-apple-500 hover:bg-apple-400 text-emerald-950 font-extrabold text-base shadow-lg shadow-apple-500/25 transition-all active:scale-95 text-center">
+                            Reserve a Table Now
+                        </a>
+                        <a href="#pricing" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition-all text-center">
+                            View 2026 Rates
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-apple-400">8+</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Live Stations</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-lavender-200">₱1,038+</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Metro Weekday</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">18+</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Nationwide Branches</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-emerald-900/50">
+                        <img src="https://placehold.co/800x650/065f46/ecfccb?text=GO+Vikings%0ALuxury+Buffet+Feast"
+                             alt="GO Vikings Luxury Eat-All-You-Can Buffet Spread"
+                             class="w-full h-72 sm:h-96 object-cover"
+                             onerror="this.src='https://placehold.co/800x650/065f46/ecfccb?text=GO+Vikings+Buffet'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 inset-x-0 p-6 flex items-end justify-between gap-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 rounded-full bg-lavender-600 text-white text-xs font-bold mb-2">Open Daily</span>
+                                <p class="text-white font-bold text-lg">Lunch: 11:00 AM – 2:30 PM</p>
+                                <p class="text-emerald-200 text-sm">Dinner: 5:00 PM – 9:30 PM</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="block text-xs text-apple-400 font-semibold uppercase">Hotline</span>
+                                <a href="tel:+63288454647" class="block text-xs font-bold text-white hover:text-apple-400 transition-colors">(02) 8845-4647</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. FEATURED STATIONS & MENU ==================== -->
+    <section id="stations" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    World-Class Spread
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Featured Stations & Menu
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Explore 8 grand buffet stations crafted fresh by Vikings chefs—from chilled ocean catches to sizzling carving boards.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div id="station-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-bold bg-emerald-600 text-white shadow-sm transition-all">
+                    All Stations (8)
+                </button>
+                <button data-filter="asian" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Asian & Seafood
+                </button>
+                <button data-filter="western" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Western & Carving
+                </button>
+                <button data-filter="sweet" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Desserts & Drinks
+                </button>
+            </div>
+
+            <!-- Stations Grid -->
+            <div id="stations-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Station Cards injected dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. 2026 RATES & INTERACTIVE BILL CALCULATOR ==================== -->
+    <section id="pricing" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-apple-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Verified 2026 Rates
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    2026 Rates & Interactive Bill Calculator
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Plan your birthday blowout, family reunion, or corporate feast with updated 2026 Vikings Philippines net rates.
+                </p>
+            </div>
+
+            <!-- 4 Rate Tier Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <!-- Metro Manila & Mega -->
+                <div class="rounded-3xl p-6 bg-slate-50 border border-slate-200 hover:border-emerald-400 transition-all flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Metro & Mega</span>
+                        <span class="text-2xl">🏙️</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Metro Manila & Mega</h3>
+                    <div class="mt-3 mb-2 space-y-1">
+                        <div>
+                            <span class="text-2xl font-extrabold text-emerald-700">~₱1,038</span>
+                            <span class="text-xs text-slate-500"> net / weekday</span>
+                        </div>
+                        <div>
+                            <span class="text-lg font-bold text-slate-800">~₱1,288</span>
+                            <span class="text-xs text-slate-500"> net / weekend & holiday</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-auto pt-3 border-t border-slate-200 leading-relaxed">
+                        SM Megamall, North EDSA, Jazz, BF Parañaque, Santa Rosa & Pampanga branches.
+                    </p>
+                </div>
+
+                <!-- Flagship SM Mall of Asia -->
+                <div class="rounded-3xl p-6 bg-gradient-to-br from-emerald-900 to-emerald-800 text-white shadow-xl ring-2 ring-apple-400 flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-apple-400 text-emerald-950 text-xs font-extrabold">Flagship</span>
+                        <span class="text-2xl">🌊</span>
+                    </div>
+                    <h3 class="text-lg font-bold">SM Mall of Asia</h3>
+                    <div class="mt-3 mb-2 space-y-1">
+                        <div>
+                            <span class="text-2xl font-extrabold text-apple-400">~₱1,138</span>
+                            <span class="text-xs text-emerald-200"> net / weekday</span>
+                        </div>
+                        <div>
+                            <span class="text-lg font-bold text-white">~₱1,388</span>
+                            <span class="text-xs text-emerald-200"> net / weekend & holiday</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-emerald-100 mt-auto pt-3 border-t border-white/15 leading-relaxed">
+                        By the Bay flagship experience featuring Manila Bay views and expanded luxury spreads.
+                    </p>
+                </div>
+
+                <!-- Birthday Celebrant Promo -->
+                <div class="rounded-3xl p-6 bg-slate-50 border border-slate-200 hover:border-lavender-400 transition-all flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold">2026 Promo</span>
+                        <span class="text-2xl">🎂</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Birthday Celebrant</h3>
+                    <div class="mt-3 mb-2">
+                        <span class="text-3xl font-extrabold text-lavender-700">FREE</span>
+                        <span class="text-xs text-slate-500 block">with valid government ID</span>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-auto pt-3 border-t border-slate-200 leading-relaxed">
+                        FREE on exact birthday (with 1 full-paying adult) or FREE during birth month (with 4 full-paying adults).
+                    </p>
+                </div>
+
+                <!-- Senior / PWD & 75+ Promo -->
+                <div class="rounded-3xl p-6 bg-slate-50 border border-slate-200 hover:border-emerald-400 transition-all flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">RA 9994 / 10754</span>
+                        <span class="text-2xl">🪪</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Senior / PWD & 75+</h3>
+                    <div class="mt-3 mb-2">
+                        <span class="text-2xl font-extrabold text-emerald-700">20% / 50% OFF</span>
+                        <span class="text-xs text-slate-500 block">+ VAT exempt</span>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-auto pt-3 border-t border-slate-200 leading-relaxed">
+                        20% off for Seniors/PWD daily, OR <strong>50% off for Senior Citizens aged 75+</strong> daily with valid ID.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Interactive Bill Calculator -->
+            <div class="rounded-3xl bg-gradient-to-br from-emerald-50 via-white to-lavender-50 border border-emerald-200 p-6 sm:p-10 shadow-lg">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8 pb-4 border-b border-emerald-200/70">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-slate-900">Interactive 2026 Bill Calculator</h3>
+                        <p class="text-sm text-slate-600">Select your branch tier, schedule, group mix, and promos for a live PHP estimate.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-emerald-200 text-xs font-bold text-emerald-700 w-fit">
+                        ⚡ Live Estimate
+                    </span>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Inputs -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="calc-tier" class="block text-sm font-bold text-slate-700 mb-2">Branch Tier</label>
+                                <select id="calc-tier" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-medium">
+                                    <option value="moa">MOA Flagship (By the Bay)</option>
+                                    <option value="metro" selected>Metro Manila & Mega</option>
+                                    <option value="provincial">Provincial Branches</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-schedule" class="block text-sm font-bold text-slate-700 mb-2">Meal Schedule</label>
+                                <select id="calc-schedule" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-medium">
+                                    <option value="weekday">Weekday Lunch / Dinner</option>
+                                    <option value="weekend">Weekend & Holiday</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-adults" class="block text-sm font-bold text-slate-700 mb-2">Regular Adults</label>
+                                <input type="number" id="calc-adults" min="0" max="50" value="4" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div>
+                                <label for="calc-kids" class="block text-sm font-bold text-slate-700 mb-2">Kids (3ft – 4ft)</label>
+                                <input type="number" id="calc-kids" min="0" max="30" value="1" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div>
+                                <label for="calc-seniors" class="block text-sm font-bold text-slate-700 mb-2">Seniors / PWD <span class="text-emerald-600 font-normal">(20% off)</span></label>
+                                <input type="number" id="calc-seniors" min="0" max="30" value="1" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div>
+                                <label for="calc-seniors75" class="block text-sm font-bold text-slate-700 mb-2">Seniors 75+ <span class="text-lavender-600 font-normal">(50% off)</span></label>
+                                <input type="number" id="calc-seniors75" min="0" max="20" value="0" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                        </div>
+
+                        <!-- Birthday Celebrant Free Seat Toggle -->
+                        <label class="flex items-center gap-3 p-4 rounded-2xl bg-lavender-50 border border-lavender-200 cursor-pointer hover:bg-lavender-100/70 transition-colors">
+                            <input type="checkbox" id="calc-birthday" class="w-5 h-5 rounded accent-lavender-600 cursor-pointer">
+                            <div>
+                                <span class="block text-sm font-bold text-slate-900">🎂 Apply Birthday Celebrant Free Seat (1 Adult FREE)</span>
+                                <span class="block text-xs text-slate-600">Valid on exact birthday (+1 paying adult) or birth month (+4 paying adults) with valid ID.</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <!-- Summary Panel -->
+                    <div class="lg:col-span-5 rounded-2xl bg-emerald-950 text-white p-6 sm:p-7 shadow-xl">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-apple-400 mb-4">Estimated Breakdown (PHP)</h4>
+                        <div class="space-y-2.5 text-sm border-b border-white/15 pb-4 mb-4">
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Adults (<span id="sum-adults-qty">4</span> × ₱<span id="sum-adult-rate">1,038</span>)</span>
+                                <span class="font-semibold shrink-0" id="sum-adults-total">₱4,152.00</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Kids 3–4ft (<span id="sum-kids-qty">1</span> × ₱<span id="sum-kid-rate">519</span>)</span>
+                                <span class="font-semibold shrink-0" id="sum-kids-total">₱519.00</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Seniors/PWD (<span id="sum-seniors-qty">1</span> × 20% off)</span>
+                                <span class="font-semibold text-apple-400 shrink-0" id="sum-seniors-total">₱830.40</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Seniors 75+ (<span id="sum-seniors75-qty">0</span> × 50% off)</span>
+                                <span class="font-semibold text-lavender-200 shrink-0" id="sum-seniors75-total">₱0.00</span>
+                            </div>
+                            <div id="sum-bday-row" class="hidden flex justify-between gap-2 text-apple-400">
+                                <span>🎂 Birthday Celebrant Free Seat</span>
+                                <span class="font-semibold shrink-0" id="sum-bday-val">-₱1,038.00</span>
+                            </div>
+                        </div>
+                        <div class="space-y-1.5 text-sm border-b border-white/15 pb-4 mb-4">
+                            <div class="flex justify-between">
+                                <span class="text-emerald-200">Subtotal</span>
+                                <span class="font-bold" id="sum-subtotal">₱5,501.40</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-emerald-200">5% Service Charge (est.)</span>
+                                <span class="font-semibold" id="sum-sc">₱275.07</span>
+                            </div>
+                        </div>
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-base font-bold text-white">Grand Total</span>
+                            <span class="text-3xl font-extrabold text-apple-400" id="sum-grand-total">₱5,776.47</span>
+                        </div>
+                        <p class="text-[11px] text-emerald-300/80 mb-5">
+                            *Service charge is calculated at 5% on net subtotal. Actual rates & promo eligibility verified upon billing.
+                        </p>
+                        <a href="#reserve" class="block w-full py-3 rounded-xl bg-apple-500 hover:bg-apple-400 text-emerald-950 font-extrabold text-center transition-colors">
+                            Reserve This Table →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. BRANCHES & DIRECTIONS ==================== -->
+    <section id="branches" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold uppercase tracking-wider mb-3">
+                    Visit Us
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Branches & Directions
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Choose between our SM Mall of Asia flagship, SM Megamall, or SM City BF Parañaque (closest Metro branch for Imus/Cavite guests).
+                </p>
+            </div>
+
+            <!-- Interactive Branch Switcher -->
+            <div class="flex flex-wrap justify-center gap-2 mb-8">
+                <button id="tab-moa" onclick="switchBranch('moa')" class="branch-tab px-5 py-3 rounded-xl text-sm font-bold bg-emerald-600 text-white shadow transition-all">
+                    📍 SM Mall of Asia (Flagship)
+                </button>
+                <button id="tab-megamall" onclick="switchBranch('megamall')" class="branch-tab px-5 py-3 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:text-emerald-700 transition-all">
+                    📍 SM Megamall
+                </button>
+                <button id="tab-bf" onclick="switchBranch('bf')" class="branch-tab px-5 py-3 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:text-emerald-700 transition-all">
+                    📍 SM City BF Parañaque
+                </button>
+            </div>
+
+            <!-- Branch 1: SM Mall of Asia (Flagship) -->
+            <div id="branch-moa" class="branch-panel grid lg:grid-cols-12 gap-8 bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-900 text-xs font-bold">🌊 By the Bay Flagship</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Manila Bay View</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Vikings — SM Mall of Asia</h3>
+                    <p class="text-slate-600 font-medium">
+                        📌 Bldg. B, By the Bay, Seaside Blvd., SM Mall of Asia, Pasay City
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Daily Hours</span>
+                            <span class="font-semibold text-slate-800">11:00 AM – 2:30 PM</span><br>
+                            <span class="font-semibold text-slate-800">5:00 PM – 9:30 PM</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Branch Hotline</span>
+                            <a href="tel:+639175653888" class="font-bold text-emerald-700 hover:underline">0917 565 3888</a>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>From Cavite / PITX:</strong> Ride a bus or EDSA Carousel directly to SM Mall of Asia. Walk toward Seaside Blvd. (By the Bay), Bldg. B.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Private Vehicle:</strong> Park at South Parking Bldg. or Seaside open lot for quick access to the bayfront dining strip.</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vikings+Luxury+Buffet+SM+Mall+of+Asia+Pasay+City" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow transition-all">
+                            Get Directions on Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="w-full h-72 sm:h-full min-h-[280px] rounded-2xl overflow-hidden bg-emerald-50 border border-emerald-200">
+                        <img src="https://placehold.co/700x500/ecfdf5/065f46?text=Map:+SM+Mall+of+Asia%0ABldg.+B,+By+the+Bay"
+                             alt="Map preview for Vikings SM Mall of Asia"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Branch 2: SM Megamall -->
+            <div id="branch-megamall" class="branch-panel hidden grid lg:grid-cols-12 gap-8 bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold">Mega Fashion Hall</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">MRT-3 Accessible</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Vikings — SM Megamall</h3>
+                    <p class="text-slate-600 font-medium">
+                        📌 4th Floor, Mega Fashion Hall, SM Megamall, EDSA cor. J. Vargas, Mandaluyong City
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Daily Hours</span>
+                            <span class="font-semibold text-slate-800">11:00 AM – 2:30 PM</span><br>
+                            <span class="font-semibold text-slate-800">5:00 PM – 9:30 PM</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Branch Hotline</span>
+                            <a href="tel:+639178241888" class="font-bold text-emerald-700 hover:underline">0917 824 1888</a>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-lavender-100 text-lavender-700 font-bold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>Via MRT-3:</strong> Alight at Ortigas or Shaw Boulevard Station, walk into SM Megamall, and head to 4th Floor Mega Fashion Hall.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-lavender-100 text-lavender-700 font-bold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Private Vehicle:</strong> Enter via J. Vargas or ADB Ave. parking entrances connected directly to Mega Fashion Hall elevators.</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vikings+Luxury+Buffet+SM+Megamall+Mandaluyong" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-lavender-600 hover:bg-lavender-700 text-white font-bold shadow transition-all">
+                            Get Directions on Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="w-full h-72 sm:h-full min-h-[280px] rounded-2xl overflow-hidden bg-lavender-50 border border-lavender-200">
+                        <img src="https://placehold.co/700x500/f3e8ff/6b21a8?text=Map:+SM+Megamall%0A4F+Mega+Fashion+Hall"
+                             alt="Map preview for Vikings SM Megamall"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Branch 3: SM City BF Parañaque -->
+            <div id="branch-bf" class="branch-panel hidden grid lg:grid-cols-12 gap-8 bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-900 text-xs font-bold">⭐ Closest for Imus/Cavite</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">South Metro</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Vikings — SM City BF Parañaque</h3>
+                    <p class="text-slate-600 font-medium">
+                        📌 2nd Floor, SM City BF Parañaque, Dr. A. Santos Ave. (Sucat Rd.), Parañaque City
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Daily Hours</span>
+                            <span class="font-semibold text-slate-800">11:00 AM – 2:30 PM</span><br>
+                            <span class="font-semibold text-slate-800">5:00 PM – 9:30 PM</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Branch Hotline</span>
+                            <a href="tel:+639178954888" class="font-bold text-emerald-700 hover:underline">0917 895 4888</a>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>From Imus / Cavite (Private Vehicle):</strong> Take Aguinaldo Hwy / Las Piñas via Alabang-Zapote Rd. or CAVITEX–Sucat exit straight to Dr. A. Santos Ave.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Via Commute:</strong> Ride a UV Express or jeepney along Sucat Road and drop off right in front of SM City BF Parañaque.</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vikings+Luxury+Buffet+SM+City+BF+Paranaque" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow transition-all">
+                            Get Directions on Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="w-full h-72 sm:h-full min-h-[280px] rounded-2xl overflow-hidden bg-emerald-50 border border-emerald-200">
+                        <img src="https://placehold.co/700x500/ecfdf5/065f46?text=Map:+SM+City+BF+Paranaque%0ADr.+A.+Santos+Ave."
+                             alt="Map preview for Vikings SM City BF Parañaque"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. TABLE RESERVATION FORM ==================== -->
+    <section id="reserve" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Instant Booking
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Reserve Your Table
+                </h2>
+                <p class="mt-3 text-slate-600 text-base">
+                    Book your feast in seconds and receive an instant <strong class="text-emerald-700">GOVIK-XXXXXX</strong> reference number.
+                </p>
+            </div>
+
+            <form id="reservation-form" class="rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-10 shadow-lg space-y-6">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="res-name" class="block text-sm font-bold text-slate-700 mb-1.5">Full Name *</label>
+                        <input type="text" id="res-name" required placeholder="e.g. Marco Santos" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="res-email" class="block text-sm font-bold text-slate-700 mb-1.5">Email Address *</label>
+                        <input type="email" id="res-email" required placeholder="marco@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="res-phone" class="block text-sm font-bold text-slate-700 mb-1.5">Mobile Number *</label>
+                        <input type="tel" id="res-phone" required placeholder="09XX XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="res-branch" class="block text-sm font-bold text-slate-700 mb-1.5">Preferred Branch *</label>
+                        <select id="res-branch" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                            <option value="SM Mall of Asia (Flagship)">SM Mall of Asia (Flagship — By the Bay)</option>
+                            <option value="SM Megamall (Mega Fashion Hall)">SM Megamall (Mega Fashion Hall)</option>
+                            <option value="SM City BF Parañaque">SM City BF Parañaque</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="res-date" class="block text-sm font-bold text-slate-700 mb-1.5">Reservation Date *</label>
+                        <input type="date" id="res-date" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="res-slot" class="block text-sm font-bold text-slate-700 mb-1.5">Time Slot *</label>
+                        <select id="res-slot" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                            <option value="Lunch (11:00 AM - 2:30 PM)">Lunch (11:00 AM – 2:30 PM)</option>
+                            <option value="Dinner (5:00 PM - 9:30 PM)">Dinner (5:00 PM – 9:30 PM)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="res-guests" class="block text-sm font-bold text-slate-700 mb-1.5">Guest Count *</label>
+                        <input type="number" id="res-guests" min="1" max="100" value="4" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="res-special" class="block text-sm font-bold text-slate-700 mb-1.5">Special Request / Occasion</label>
+                        <input type="text" id="res-special" placeholder="Birthday promo, Anniversary, High chair" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                </div>
+
+                <button type="submit" id="res-submit-btn" class="w-full py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base shadow-lg hover:shadow-xl transition-all active:scale-[0.99]">
+                    Confirm Table Reservation
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== 7. NUTRITION GUIDE & MINDFUL DINING ==================== -->
+    <section id="nutrition" class="py-16 sm:py-24 bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-apple-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-lavender-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-apple-500/20 text-apple-400 border border-apple-400/30 text-xs font-bold uppercase tracking-wider mb-3">
+                    Wellness & Mindful Dining
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold">
+                    Nutrition Guide & Mindful Dining
+                </h2>
+                <p class="mt-3 text-emerald-100 text-base sm:text-lg">
+                    Eat like a Viking—mindfully. Balance all 8 luxury stations using simple plate strategies, ask quick dietary questions, or consult a referred Registered Nutritionist-Dietitian (RND).
+                </p>
+            </div>
+
+            <!-- Half-Quarter-Quarter Buffet Rule Banner -->
+            <div class="rounded-3xl bg-white/10 backdrop-blur-sm border border-white/15 p-6 sm:p-8 mb-12 grid lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-5">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-apple-400 mb-2">The “Half-Quarter-Quarter” Buffet Rule</h3>
+                    <p class="text-sm text-emerald-100 leading-relaxed">
+                        A smart, satisfying way to enjoy Vikings without feeling weighed down. Start with a smaller plate, hydrate with water first, and savor each dish slowly.
+                    </p>
+                </div>
+                <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
+                    <div class="rounded-2xl bg-emerald-950/70 border border-apple-400/30 p-4 text-center">
+                        <div class="text-2xl font-extrabold text-apple-400">½ Plate</div>
+                        <div class="text-xs font-bold text-white mt-1">Veggies & Fiber</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Fresh salads, steamed greens, sinigang veggies & fruit.</p>
+                    </div>
+                    <div class="rounded-2xl bg-emerald-950/70 border border-white/20 p-4 text-center">
+                        <div class="text-2xl font-extrabold text-white">¼ Plate</div>
+                        <div class="text-xs font-bold text-white mt-1">Lean Protein</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Sashimi, steamed seafood, lean roast beef or turkey.</p>
+                    </div>
+                    <div class="rounded-2xl bg-emerald-950/70 border border-lavender-400/30 p-4 text-center">
+                        <div class="text-2xl font-extrabold text-lavender-200">¼ Plate</div>
+                        <div class="text-xs font-bold text-white mt-1">Smart Carbs</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Small scoop of noodles, pasta, rice, or sushi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 Filterable Nutrition Guide Cards -->
+            <div class="mb-16">
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-8">
+                    <button data-nutri-filter="all" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-apple-500 text-emerald-950 shadow transition-all">
+                        All Guides
+                    </button>
+                    <button data-nutri-filter="balanced" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Balanced Plate
+                    </button>
+                    <button data-nutri-filter="protein" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        High-Protein
+                    </button>
+                    <button data-nutri-filter="light" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Lighter Picks
+                    </button>
+                    <button data-nutri-filter="plant" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Plant-Forward
+                    </button>
+                    <button data-nutri-filter="lowsugar" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Low-Sugar Treats
+                    </button>
+                </div>
+
+                <div id="nutrition-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Nutrition cards injected via JS -->
+                </div>
+            </div>
+
+            <!-- Interactive Diet Q&A + Partner RND Referral & Booking Form -->
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Diet Q&A Widget -->
+                <div class="lg:col-span-5 rounded-3xl bg-white text-slate-800 p-6 sm:p-8 shadow-2xl">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-9 h-9 rounded-xl bg-lavender-100 text-lavender-700 flex items-center justify-center text-lg">💬</span>
+                        <div>
+                            <h3 class="text-xl font-extrabold text-slate-900">Ask About Your Diet</h3>
+                            <p class="text-xs text-slate-500">Instant moderation tips for GO Vikings</p>
+                        </div>
+                    </div>
+
+                    <p class="text-sm text-slate-600 mb-4">Tap a dietary concern or type your own question:</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <button type="button" onclick="answerDietConcern('hypertension')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 transition-colors">
+                            Hypertension
+                        </button>
+                        <button type="button" onclick="answerDietConcern('diabetes')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-lavender-50 text-lavender-700 hover:bg-lavender-100 border border-lavender-200 transition-colors">
+                            Diabetes
+                        </button>
+                        <button type="button" onclick="answerDietConcern('weight')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-apple-100 text-emerald-900 hover:bg-lime-200 border border-lime-300 transition-colors">
+                            Weight Management
+                        </button>
+                        <button type="button" onclick="answerDietConcern('allergy')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200 transition-colors">
+                            Seafood / Nut Allergies
+                        </button>
+                        <button type="button" onclick="answerDietConcern('cholesterol')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 transition-colors">
+                            Cholesterol
+                        </button>
+                    </div>
+
+                    <form id="diet-qa-form" class="flex gap-2 mb-5">
+                        <input type="text" id="diet-qa-input" placeholder="e.g. Best low-carb seafood picks?" class="flex-1 min-w-0 px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                        <button type="submit" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shrink-0 transition-colors">
+                            Ask
+                        </button>
+                    </form>
+
+                    <div id="diet-qa-result" class="rounded-2xl bg-gradient-to-br from-emerald-50 to-lavender-50 border border-emerald-200 p-4 text-sm space-y-2">
+                        <p class="font-bold text-emerald-900">🌿 Mindful Eating Reminder</p>
+                        <p class="text-slate-600 leading-relaxed">
+                            Select any dietary topic above for recommended stations and moderation tips tailored to GO Vikings.
+                        </p>
+                    </div>
+                    <p class="text-[11px] text-slate-400 mt-3">
+                        *Disclaimer: Guidance is for general wellness awareness only and does not replace personalized medical advice.
+                    </p>
+                </div>
+
+                <!-- Partner Registered Nutritionist-Dietitian (RND) Referral & Booking Form -->
+                <div class="lg:col-span-7 rounded-3xl bg-white text-slate-800 p-6 sm:p-8 shadow-2xl border-t-4 border-apple-500">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">🩺</span>
+                            <div>
+                                <h3 class="text-xl font-extrabold text-slate-900">Partner Dietitian (RND) Referral & Booking</h3>
+                                <p class="text-xs text-slate-500">Consult with a referred Registered Nutritionist-Dietitian</p>
+                            </div>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold w-fit">
+                            Online & Onsite
+                        </span>
+                    </div>
+
+                    <form id="dietitian-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="rnd-name" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                                <input type="text" id="rnd-name" required placeholder="e.g. Andrea Reyes" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="rnd-contact" class="block text-xs font-bold text-slate-700 mb-1">Email or Mobile Number *</label>
+                                <input type="text" id="rnd-contact" required placeholder="andrea@email.com / 09XX XXX XXXX" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="rnd-goal" class="block text-xs font-bold text-slate-700 mb-1">Dietary Goal / Focus *</label>
+                                <select id="rnd-goal" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                                    <option value="Weight Management & Portion Control">Weight Management & Portion Control</option>
+                                    <option value="Blood Sugar / Diabetes Friendly Plan">Blood Sugar / Diabetes Friendly Plan</option>
+                                    <option value="Heart Health (Low Sodium / Cholesterol)">Heart Health (Low Sodium / Cholesterol)</option>
+                                    <option value="Food Allergies & Intolerances">Food Allergies & Intolerances</option>
+                                    <option value="Family & Kids Balanced Nutrition">Family & Kids Balanced Nutrition</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rnd-mode" class="block text-xs font-bold text-slate-700 mb-1">Consultation Mode *</label>
+                                <select id="rnd-mode" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                                    <option value="Online Video Call">Online Video Call (Zoom / Meet)</option>
+                                    <option value="Onsite — SM Mall of Asia Partner Desk">Onsite — SM Mall of Asia Partner Desk</option>
+                                    <option value="Onsite — SM Megamall Partner Desk">Onsite — SM Megamall Partner Desk</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rnd-date" class="block text-xs font-bold text-slate-700 mb-1">Preferred Date *</label>
+                                <input type="date" id="rnd-date" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="rnd-time" class="block text-xs font-bold text-slate-700 mb-1">Preferred Time *</label>
+                                <select id="rnd-time" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                                    <option value="Morning (9:00 AM - 11:30 AM)">Morning (9:00 AM – 11:30 AM)</option>
+                                    <option value="Afternoon (1:30 PM - 4:30 PM)">Afternoon (1:30 PM – 4:30 PM)</option>
+                                    <option value="Early Evening (5:00 PM - 7:00 PM)">Early Evening (5:00 PM – 7:00 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="rnd-notes" class="block text-xs font-bold text-slate-700 mb-1">Notes or Allergies (Optional)</label>
+                            <textarea id="rnd-notes" rows="2" placeholder="Share any health conditions or specific questions for your RND..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" id="rnd-submit-btn" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-700 hover:to-emerald-800 text-white font-extrabold text-sm sm:text-base shadow-lg transition-all active:scale-[0.99]">
+                            Book Referred Dietitian Consultation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-400 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 group">
+                            <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-sm group-hover:scale-105 transition-transform">
+                                GO
+                            </div>
+                            <span class="text-white font-extrabold text-lg group-hover:text-apple-400 transition-colors">GO Foods | GO Vikings</span>
+                        </a>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Luxury eat-all-you-can dining featuring 8+ curated live stations, celebratory promos, and mindful dining guidance. Part of the <a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" class="text-apple-400 hover:underline font-semibold">GO Foods Hub</a>.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Operating Hours & Hotline</h4>
+                    <p class="text-sm">Open Daily</p>
+                    <p class="text-sm">Lunch: 11:00 AM – 2:30 PM</p>
+                    <p class="text-sm">Dinner: 5:00 PM – 9:30 PM</p>
+                    <p class="text-sm text-apple-400 font-semibold mt-2">(02) 8845-4647 (8-VIKINGS)</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Quick Links</h4>
+                    <ul class="space-y-1.5 text-sm">
+                        <li><a href="https://gofoodshub.vercel.app/" target="_top" rel="noopener noreferrer" class="text-apple-400 hover:underline font-semibold transition-colors">GO Foods Hub (Home)</a></li>
+                        <li><a href="#stations" class="hover:text-apple-400 transition-colors">Stations & Menu</a></li>
+                        <li><a href="#pricing" class="hover:text-apple-400 transition-colors">2026 Rates & Calculator</a></li>
+                        <li><a href="#branches" class="hover:text-apple-400 transition-colors">Branches & Directions</a></li>
+                        <li><a href="#nutrition" class="hover:text-apple-400 transition-colors">Nutrition Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-10 pt-6 border-t border-white/10 text-xs flex flex-col sm:flex-row items-center justify-between gap-2">
+                <span>© 2026 GO Foods | GO Vikings. All rights reserved.</span>
+                <span class="text-slate-500">SM Mall of Asia • SM Megamall • SM City BF Parañaque</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 9. TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-5 right-5 z-[100] max-w-sm w-full transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300">
+        <div class="bg-emerald-950 text-white border border-apple-400/50 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+            <span id="toast-icon" class="text-xl">✅</span>
+            <div class="flex-1 min-w-0">
+                <p id="toast-title" class="font-bold text-sm text-apple-400">Success</p>
+                <p id="toast-message" class="text-xs text-emerald-100 mt-0.5 leading-relaxed"></p>
+            </div>
+            <button onclick="hideToast()" class="text-slate-400 hover:text-white text-sm font-bold px-1">✕</button>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Silent Apps Script Web App endpoint (no visible Code.gs UI block)
+        const APPS_SCRIPT_URL = '';
+
+        // 1. 8 Buffet Stations Data
+        const STATIONS = [
+            {
+                id: 1, category: 'asian', emoji: '🍣', name: 'Japanese Station', badge: 'Fresh Daily',
+                desc: 'Chilled sushi bar serving thick-cut sashimi, handcrafted maki rolls, and crisp golden tempura.',
+                dishes: ['Fresh Sashimi', 'Sushi', 'Maki', 'Tempura']
+            },
+            {
+                id: 2, category: 'western', emoji: '🥩', name: 'Carving Station', badge: 'Chef Special',
+                desc: 'Grand live carving counter featuring slow-roasted meats, crackling belly, and rich savory jus.',
+                dishes: ['Slow-Roasted Beef', 'Lechon Belly', 'Roast Turkey']
+            },
+            {
+                id: 3, category: 'asian', emoji: '🦞', name: 'Seafood Bar', badge: 'Must-Try',
+                desc: 'Ocean-fresh chilled and steamed catches replenished continuously throughout lunch and dinner.',
+                dishes: ['Steamed Shrimp', 'Mussels', 'Oysters', 'Crab']
+            },
+            {
+                id: 4, category: 'asian', emoji: '🍲', name: 'Filipino Station', badge: 'Fan Favorite',
+                desc: 'Heritage Filipino fiesta classics prepared fresh for joyful family-style dining.',
+                dishes: ['Kare-Kare', 'Sinigang', 'Crispy Pata', 'Sisig']
+            },
+            {
+                id: 5, category: 'asian', emoji: '🥟', name: 'Chinese & Dimsum', badge: 'Must-Try',
+                desc: 'Bamboo baskets of steaming dimsum alongside roasted duck and wok-tossed noodles.',
+                dishes: ['Hakaw', 'Siomai', 'Peking Duck', 'Noodles']
+            },
+            {
+                id: 6, category: 'western', emoji: '🍕', name: 'Italian & Western', badge: 'Comfort',
+                desc: 'Made-to-order pasta tossed in rich sauces, brick-oven pizzas, and grilled steak cuts.',
+                dishes: ['Fresh Pasta', 'Wood-Fired Pizza', 'Steak']
+            },
+            {
+                id: 7, category: 'sweet', emoji: '🍨', name: 'Dessert Bar', badge: 'Must-Try',
+                desc: 'Decadent sweet endings from artisan gelato scoops to warm crepes and classic Halo-Halo.',
+                dishes: ['Gelato', 'Crepes', 'Halo-Halo', 'Cakes']
+            },
+            {
+                id: 8, category: 'sweet', emoji: '🍺', name: 'Beverage Bar', badge: 'Unlimited',
+                desc: 'Free-flowing chilled juices, freshly brewed coffee, draft beer, and sparkling sodas.',
+                dishes: ['Fresh Juices', 'Brewed Coffee', 'Draft Beer / Sodas']
+            }
+        ];
+
+        function renderStations(filter = 'all') {
+            const grid = document.getElementById('stations-grid');
+            const filtered = filter === 'all' ? STATIONS : STATIONS.filter(s => s.category === filter);
+
+            grid.innerHTML = filtered.map(station => `
+                <article class="group rounded-3xl bg-white border border-slate-200 p-6 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-50 to-apple-100 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            ${station.emoji}
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${station.badge === 'Must-Try' ? 'bg-lavender-100 text-lavender-700' : 'bg-emerald-50 text-emerald-700'}">
+                            ${station.badge}
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900 mb-2">${station.name}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">${station.desc}</p>
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-slate-100">
+                        ${station.dishes.map(d => `<span class="px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-700">${d}</span>`).join('')}
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-emerald-600', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                btn.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
+                renderStations(btn.dataset.filter);
+            });
+        });
+
+        // 2. 2026 Interactive Bill Calculator
+        const RATE_TABLE = {
+            moa:        { weekday: 1138, weekend: 1388 },
+            metro:      { weekday: 1038, weekend: 1288 },
+            provincial: { weekday: 988,  weekend: 1188 }
+        };
+
+        function updateCalculator() {
+            const tier = document.getElementById('calc-tier').value;
+            const schedule = document.getElementById('calc-schedule').value;
+            const adults = Math.max(0, parseInt(document.getElementById('calc-adults').value, 10) || 0);
+            const kids = Math.max(0, parseInt(document.getElementById('calc-kids').value, 10) || 0);
+            const seniors = Math.max(0, parseInt(document.getElementById('calc-seniors').value, 10) || 0);
+            const seniors75 = Math.max(0, parseInt(document.getElementById('calc-seniors75').value, 10) || 0);
+            const applyBirthday = document.getElementById('calc-birthday').checked;
+
+            const adultRate = RATE_TABLE[tier][schedule];
+            const kidRate = Math.round(adultRate * 0.50);
+            const seniorRate = adultRate * 0.80;   // 20% off
+            const senior75Rate = adultRate * 0.50; // 50% off
+
+            const adultsTotal = adults * adultRate;
+            const kidsTotal = kids * kidRate;
+            const seniorsTotal = seniors * seniorRate;
+            const seniors75Total = seniors75 * senior75Rate;
+            const bdayDiscount = (applyBirthday && adults > 0) ? adultRate : 0;
+
+            const subtotal = Math.max(0, adultsTotal + kidsTotal + seniorsTotal + seniors75Total - bdayDiscount);
+            const serviceCharge = subtotal * 0.05;
+            const grandTotal = subtotal + serviceCharge;
+
+            const fmt = (n) => '₱' + n.toLocaleString('en-PH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('sum-adults-qty').textContent = adults;
+            document.getElementById('sum-adult-rate').textContent = adultRate.toLocaleString('en-PH');
+            document.getElementById('sum-adults-total').textContent = fmt(adultsTotal);
+
+            document.getElementById('sum-kids-qty').textContent = kids;
+            document.getElementById('sum-kid-rate').textContent = kidRate.toLocaleString('en-PH');
+            document.getElementById('sum-kids-total').textContent = fmt(kidsTotal);
+
+            document.getElementById('sum-seniors-qty').textContent = seniors;
+            document.getElementById('sum-seniors-total').textContent = fmt(seniorsTotal);
+
+            document.getElementById('sum-seniors75-qty').textContent = seniors75;
+            document.getElementById('sum-seniors75-total').textContent = fmt(seniors75Total);
+
+            const bdayRow = document.getElementById('sum-bday-row');
+            if (bdayDiscount > 0) {
+                bdayRow.classList.remove('hidden');
+                document.getElementById('sum-bday-val').textContent = '-' + fmt(bdayDiscount);
+            } else {
+                bdayRow.classList.add('hidden');
+            }
+
+            document.getElementById('sum-subtotal').textContent = fmt(subtotal);
+            document.getElementById('sum-sc').textContent = fmt(serviceCharge);
+            document.getElementById('sum-grand-total').textContent = fmt(grandTotal);
+        }
+
+        ['calc-tier', 'calc-schedule', 'calc-adults', 'calc-kids', 'calc-seniors', 'calc-seniors75', 'calc-birthday'].forEach(id => {
+            document.getElementById(id).addEventListener('input', updateCalculator);
+            document.getElementById(id).addEventListener('change', updateCalculator);
+        });
+
+        // 3. Branch Switcher
+        function switchBranch(branchId) {
+            document.querySelectorAll('.branch-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById('branch-' + branchId).classList.remove('hidden');
+
+            document.querySelectorAll('.branch-tab').forEach(t => {
+                t.classList.remove('bg-emerald-600', 'text-white', 'shadow');
+                t.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+            });
+            const activeTab = document.getElementById('tab-' + branchId);
+            activeTab.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+            activeTab.classList.add('bg-emerald-600', 'text-white', 'shadow');
+        }
+
+        // 4. Toast Notification Helper
+        let toastTimer = null;
+        function showToast(title, message, icon = '✅') {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+            document.getElementById('toast-icon').textContent = icon;
+            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(hideToast, 6000);
+        }
+        function hideToast() {
+            document.getElementById('toast').classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        }
+
+        // 5. Reservation Form Submission (Silent Apps Script)
+        document.getElementById('reservation-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('res-submit-btn');
+            const originalText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Confirming Reservation...';
+
+            const payload = {
+                name: document.getElementById('res-name').value.trim(),
+                email: document.getElementById('res-email').value.trim(),
+                phone: document.getElementById('res-phone').value.trim(),
+                branch: document.getElementById('res-branch').value,
+                date: document.getElementById('res-date').value,
+                slot: document.getElementById('res-slot').value,
+                guests: document.getElementById('res-guests').value,
+                special: document.getElementById('res-special').value.trim()
+            };
+
+            try {
+                if (APPS_SCRIPT_URL) {
+                    await fetch(APPS_SCRIPT_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                } else {
+                    await new Promise(resolve => setTimeout(resolve, 650));
+                }
+
+                const refNo = 'GOVIK-' + Math.floor(100000 + Math.random() * 900000);
+                showToast(
+                    'Reservation Confirmed! (' + refNo + ')',
+                    `${payload.name}, your table for ${payload.guests} at ${payload.branch} (${payload.date}) is confirmed.`,
+                    '👑'
+                );
+                this.reset();
+                document.getElementById('res-guests').value = 4;
+                setDefaultDates();
+            } catch (err) {
+                showToast('Submission Error', 'Please check your connection and try again.', '⚠️');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+            }
+        });
+
+        // 6. 6 Filterable Nutrition Guide Cards
+        const NUTRITION_GUIDES = [
+            {
+                category: 'balanced', title: 'Balanced Plate', stations: 'Filipino & Carving',
+                calories: '~480–580 kcal', sodium: 'Moderate', sugar: 'Low',
+                badgeColor: 'bg-emerald-500/20 text-apple-400',
+                picks: 'Sinigang veggies + lean slice of slow-roasted beef + ½ cup rice.',
+                tip: 'Go light on gravies and soy/patis dipping sauces.'
+            },
+            {
+                category: 'protein', title: 'High-Protein', stations: 'Japanese & Seafood',
+                calories: '~400–500 kcal', sodium: 'Moderate', sugar: 'Very Low',
+                badgeColor: 'bg-apple-500/20 text-apple-400',
+                picks: 'Fresh sashimi, steamed shrimp, oysters, and lean roast turkey.',
+                tip: 'Eat lean protein first to feel satisfied longer.'
+            },
+            {
+                category: 'light', title: 'Lighter Picks', stations: 'Chinese & Japanese',
+                calories: '~300–400 kcal', sodium: 'Moderate', sugar: 'Low',
+                badgeColor: 'bg-lavender-500/20 text-lavender-200',
+                picks: 'Steamed hakaw, siomai, clear soups, and cucumber maki.',
+                tip: 'Opt for steamed dishes over deep-fried options.'
+            },
+            {
+                category: 'plant', title: 'Plant-Forward', stations: 'Filipino & Salad Bar',
+                calories: '~250–340 kcal', sodium: 'Low–Mod', sugar: 'Low',
+                badgeColor: 'bg-emerald-500/20 text-apple-400',
+                picks: 'Fresh garden greens, roasted veggies, and sinigang vegetables.',
+                tip: 'Drizzle olive oil & calamansi instead of heavy dressings.'
+            },
+            {
+                category: 'lowsugar', title: 'Low-Sugar Treats', stations: 'Dessert Bar',
+                calories: '~150–230 kcal', sodium: 'Low', sugar: 'Moderate',
+                badgeColor: 'bg-lavender-500/20 text-lavender-200',
+                picks: 'Single small scoop of gelato or shared Halo-Halo with extra ice.',
+                tip: 'Share a slice of cake with the table for a light sweet finish.'
+            },
+            {
+                category: 'balanced', title: 'Smart Hydration', stations: 'Beverage Bar',
+                calories: '~0–80 kcal', sodium: 'Low', sugar: 'Low',
+                badgeColor: 'bg-apple-500/20 text-apple-400',
+                picks: 'Iced water with calamansi, freshly brewed coffee, or unsweetened tea.',
+                tip: 'Pace yourself by drinking water between buffet rounds.'
+            }
+        ];
+
+        function renderNutritionGuides(filter = 'all') {
+            const grid = document.getElementById('nutrition-grid');
+            const items = filter === 'all' ? NUTRITION_GUIDES : NUTRITION_GUIDES.filter(item => item.category === filter);
+
+            grid.innerHTML = items.map(item => `
+                <article class="rounded-3xl bg-white/10 backdrop-blur-sm border border-white/15 p-6 hover:bg-white/15 transition-all flex flex-col">
+                    <div class="flex items-start justify-between gap-2 mb-3">
+                        <span class="px-3 py-1 rounded-full text-[11px] font-bold ${item.badgeColor}">${item.stations}</span>
+                        <span class="text-xs font-extrabold text-white/90">${item.calories}</span>
+                    </div>
+                    <h4 class="text-lg font-extrabold text-white mb-2">${item.title}</h4>
+                    <p class="text-sm text-emerald-100 leading-relaxed mb-4 flex-1">${item.picks}</p>
+                    <div class="flex items-center gap-3 text-[11px] font-semibold text-emerald-200 mb-3 pt-3 border-t border-white/10">
+                        <span>Sodium: <strong class="text-white">${item.sodium}</strong></span>
+                        <span>•</span>
+                        <span>Sugar: <strong class="text-white">${item.sugar}</strong></span>
+                    </div>
+                    <p class="text-xs text-apple-400 bg-emerald-950/60 rounded-xl px-3 py-2">
+                        💡 ${item.tip}
+                    </p>
+                </article>
+            `).join('');
+        }
+
+        document.querySelectorAll('.nutri-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.nutri-filter-btn').forEach(b => {
+                    b.classList.remove('bg-apple-500', 'text-emerald-950', 'shadow');
+                    b.classList.add('bg-white/10', 'text-white', 'border', 'border-white/15');
+                });
+                btn.classList.remove('bg-white/10', 'text-white', 'border', 'border-white/15');
+                btn.classList.add('bg-apple-500', 'text-emerald-950', 'shadow');
+                renderNutritionGuides(btn.dataset.nutriFilter);
+            });
+        });
+
+        // 7. Interactive Diet Q&A Widget
+        const DIET_ADVICE = {
+            hypertension: {
+                title: 'Hypertension / Low-Sodium Awareness',
+                picks: 'Fresh sashimi (light soy dip), steamed shrimp, lean roast turkey, garden salad, and water.',
+                limit: 'Crispy pata, sisig, heavy gravies, salted seafood sauces, and soy/patis dipping bowls.'
+            },
+            diabetes: {
+                title: 'Diabetes / Low-Sugar Awareness',
+                picks: 'Grilled steak, sashimi, steamed seafood, roasted vegetables, and black brewed coffee or water.',
+                limit: 'Multiple scoops of noodles/pasta, sweet glazes, gelato, cakes, crepes, and sweetened juices.'
+            },
+            weight: {
+                title: 'Weight Management & Portion Control',
+                picks: 'Use the Half-Quarter-Quarter rule: start with veggies & broth, add lean protein, and take tasting spoons of carbs.',
+                limit: 'Deep-fried tempura, lechon belly fat, creamy pastas, and sugary sodas.'
+            },
+            allergy: {
+                title: 'Seafood / Nut Allergy Awareness',
+                picks: 'Slow-roasted beef, roast turkey, simple grilled cuts, and plain steamed rice.',
+                limit: 'Seafood Bar items (shrimp, crab, oysters, mussels), Kare-Kare (peanuts), and shared tongs.'
+            },
+            cholesterol: {
+                title: 'Cholesterol Awareness',
+                picks: 'Fish sashimi, steamed dimsum, clear soups, veggie dishes, and brewed coffee or water.',
+                limit: 'Lechon belly, crispy pata, shrimp/crab in excess, buttered sauces, and creamy desserts.'
+            }
+        };
+
+        function answerDietConcern(key) {
+            const advice = DIET_ADVICE[key];
+            if (!advice) return;
+            document.getElementById('diet-qa-result').innerHTML = `
+                <p class="font-extrabold text-emerald-900">✅ ${advice.title}</p>
+                <p class="text-slate-700"><strong>Recommended Picks:</strong> ${advice.picks}</p>
+                <p class="text-lavender-800"><strong>Enjoy in Moderation:</strong> ${advice.limit}</p>
+            `;
+        }
+
+        document.getElementById('diet-qa-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const q = document.getElementById('diet-qa-input').value.trim().toLowerCase();
+            if (!q) return;
+            if (q.includes('sodium') || q.includes('bp') || q.includes('salt') || q.includes('hyper')) return answerDietConcern('hypertension');
+            if (q.includes('sugar') || q.includes('diabet') || q.includes('sweet') || q.includes('carb')) return answerDietConcern('diabetes');
+            if (q.includes('weight') || q.includes('diet') || q.includes('calorie') || q.includes('slim')) return answerDietConcern('weight');
+            if (q.includes('allerg') || q.includes('shrimp') || q.includes('nut') || q.includes('seafood')) return answerDietConcern('allergy');
+            if (q.includes('cholesterol') || q.includes('fat') || q.includes('heart')) return answerDietConcern('cholesterol');
+
+            document.getElementById('diet-qa-result').innerHTML = `
+                <p class="font-extrabold text-emerald-900">🌿 General Mindful Tip</p>
+                <p class="text-slate-700">For "<strong>${q}</strong>", follow the Half-Quarter-Quarter plate rule, prioritize fresh veggies & lean protein from our Japanese/Carving stations, and consider booking a referred RND consultation on the right.</p>
+            `;
+        });
+
+        // 8. Partner Dietitian Referral & Booking Form Submission
+        document.getElementById('dietitian-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const btn = document.getElementById('rnd-submit-btn');
+            const originalText = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = 'Creating Referral Request...';
+
+            const name = document.getElementById('rnd-name').value.trim();
+            const goal = document.getElementById('rnd-goal').value;
+            const mode = document.getElementById('rnd-mode').value;
+            const date = document.getElementById('rnd-date').value;
+
+            await new Promise(resolve => setTimeout(resolve, 650));
+            const refNo = 'RND-' + Math.floor(100000 + Math.random() * 900000);
+
+            showToast(
+                'Dietitian Referral Booked! (' + refNo + ')',
+                `${name}, your ${mode} session for "${goal}" on ${date} has been received. A partner RND will contact you shortly.`,
+                '🩺'
+            );
+
+            this.reset();
+            setDefaultDates();
+            btn.disabled = false;
+            btn.textContent = originalText;
+        });
+
+        // 9. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        function setDefaultDates() {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const tomorrowStr = tomorrow.toISOString().split('T')[0];
+            document.getElementById('res-date').value = tomorrowStr;
+            document.getElementById('rnd-date').value = tomorrowStr;
+        }
+
+        // Initialize on DOMContentLoaded
+        window.addEventListener('DOMContentLoaded', () => {
+            renderStations('all');
+            renderNutritionGuides('all');
+            updateCalculator();
+            setDefaultDates();
+        });
+    </script>
+</body>
+</html>
