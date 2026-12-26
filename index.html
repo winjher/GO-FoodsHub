@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GO Foods — Restaurant Menu Hub & Directory (A–Z)</title>
+    <title>GO Foods Hub — Curated Restaurant Directory (A–Z)</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome 6 CDN -->
@@ -23,26 +23,28 @@
                     },
                     colors: {
                         emerald: {
+                            500: '#10B981',
                             600: '#059669',
                             700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
-                            950: '#022c22',
+                            800: '#065F46',
+                            900: '#064E3B',
+                            950: '#022C22',
                         },
                         apple: {
-                            100: '#ecfccb',
-                            400: '#a3e635',
-                            500: '#84cc16',
-                            600: '#65a30d',
+                            100: '#ECFCCB',
+                            400: '#A3E635',
+                            500: '#84CC16',
+                            600: '#65A30D',
                         },
                         lavender: {
-                            50: '#f5f3ff',
-                            100: '#ede9fe',
-                            200: '#ddd6fe',
-                            600: '#7c3aed',
-                            700: '#6d28d9',
+                            50: '#F5F3FF',
+                            100: '#EDE9FE',
+                            200: '#DDD6FE',
+                            300: '#C4B5FD',
+                            600: '#7C3AED',
+                            700: '#6D28D9',
                         },
-                        offwhite: '#f8faf8',
+                        offwhite: '#F9FAFB',
                     }
                 }
             }
@@ -56,25 +58,26 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <!-- Brand Logo -->
-                <a href="go-foods-menu.html" class="flex items-center gap-2.5 group">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
+                <a href="index.html" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-apple-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
                         GO
                     </div>
                     <div class="leading-tight">
-                        <span class="block text-xs font-bold text-emerald-700 tracking-wider uppercase">GO Foods</span>
-                        <span class="block text-lg font-serif font-bold text-slate-900 -mt-0.5">Menu <span class="text-lavender-600">Hub</span></span>
+                        <span class="block text-xs font-bold text-emerald-600 tracking-wider uppercase">GO Foods</span>
+                        <span class="block text-lg font-serif font-bold text-slate-900 -mt-0.5">Hub <span class="text-lavender-600">A–Z</span></span>
                     </div>
                 </a>
 
-                <!-- Visible Burger Menu Button (Desktop & Mobile) -->
+                <!-- Home Link & Prominent Burger Menu Button (Visible on Desktop & Mobile) -->
                 <div class="flex items-center gap-3">
-                    <a href="#directory" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold text-emerald-700 hover:bg-emerald-50 transition-colors">
-                        <i class="fa-solid fa-compass"></i> Directory
+                    <a href="index.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/60 transition-colors">
+                        <i class="fa-solid fa-house text-xs"></i>
+                        <span>Home</span>
                     </a>
                     <button id="burger-menu-btn" aria-label="Open GO Foods Restaurants Menu" aria-expanded="false"
-                            class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 shadow-sm transition-colors">
-                        <i class="fa-solid fa-bars text-lg"></i>
-                        <span class="hidden sm:inline text-xs font-extrabold uppercase tracking-wider">GO Foods</span>
+                            class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-all active:scale-95">
+                        <i class="fa-solid fa-bars text-base"></i>
+                        <span class="hidden sm:inline text-xs font-extrabold uppercase tracking-wider">Menu</span>
                     </button>
                 </div>
             </div>
@@ -87,24 +90,29 @@
                     <i class="fa-solid fa-utensils"></i> GO Foods Restaurants (A–Z)
                 </p>
                 <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
-                    <a href="go-abe-buffet.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
+                    <!-- Current Hub Link -->
+                    <a href="index.html" aria-current="page" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-bold text-sm bg-emerald-50 text-emerald-900 border border-emerald-300 shadow-sm">
+                        <span>GO Foods Hub</span>
+                        <span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider">Current</span>
+                    </a>
+                    <!-- 1. GO Abe Buffet -->
+                    <a href="go-abebuffet.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
                         <span>GO Abe Buffet</span>
                         <i class="fa-solid fa-arrow-right text-xs text-emerald-600"></i>
                     </a>
-                    <a href="go-buffet-101.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
+                    <!-- 2. GO Buffet 101 -->
+                    <a href="go-buffet101.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
                         <span>GO Buffet 101</span>
                         <i class="fa-solid fa-arrow-right text-xs text-emerald-600"></i>
                     </a>
-                    <a href="go-crab-bites.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
+                    <!-- 3. GO Crab Bites -->
+                    <a href="go-crabbites.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
                         <span>GO Crab Bites</span>
                         <i class="fa-solid fa-arrow-right text-xs text-emerald-600"></i>
                     </a>
+                    <!-- 4. GO Kubyertos -->
                     <a href="go-kubyertos.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
                         <span>GO Kubyertos</span>
-                        <i class="fa-solid fa-arrow-right text-xs text-emerald-600"></i>
-                    </a>
-                    <a href="go-rsm-la-terrazza.html" class="drawer-link flex items-center justify-between px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 bg-offwhite hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 transition-all">
-                        <span>GO RSM La Terrazza</span>
                         <i class="fa-solid fa-arrow-right text-xs text-emerald-600"></i>
                     </a>
                 </div>
@@ -112,193 +120,218 @@
         </div>
     </header>
 
-    <!-- ==================== 2. HERO SECTION ==================== -->
-    <section class="relative overflow-hidden bg-gradient-to-br from-emerald-800 via-emerald-700 to-emerald-900 text-white">
+    <!-- ==================== 2. HERO SECTION WITH SEARCH / FILTER ==================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-emerald-800 via-emerald-600 to-emerald-900 text-white">
         <!-- Ambient Glow Blobs -->
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-apple-500/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-lavender-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-lavender-300/25 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-apple-400 text-xs sm:text-sm font-semibold mb-6">
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-apple-400 text-xs sm:text-sm font-semibold mb-5">
                 <i class="fa-solid fa-leaf"></i>
-                <span>Mindful Dining • Budgets • Directions • RND Guides</span>
+                <span>Curated Partner Restaurants • Branches &amp; Mindful Dining</span>
             </div>
 
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-                GO Foods — <span class="text-transparent bg-clip-text bg-gradient-to-r from-apple-400 via-lime-200 to-lavender-200 italic">Restaurant Menu Hub</span>
+                Welcome to <span class="text-transparent bg-clip-text bg-gradient-to-r from-apple-400 via-lime-200 to-lavender-200 italic">GO Foods Hub</span>
             </h1>
 
-            <p class="mt-5 text-base sm:text-lg text-emerald-50 max-w-2xl mx-auto leading-relaxed">
-                Explore our curated collection of Filipino and international restaurants in alphabetical order. Plan your estimated budget, find branch directions, and dine with mindful balance using our RND nutrition guides.
+            <p class="mt-4 text-base sm:text-lg text-emerald-50 max-w-2xl mx-auto leading-relaxed">
+                Explore our official directory of partner restaurants in alphabetical order. Search by branch location, cuisine style, or restaurant name to view menus, bill estimators, and directions.
             </p>
 
-            <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-                <a href="#directory" class="px-7 py-3.5 rounded-2xl bg-apple-500 hover:bg-apple-400 text-emerald-950 font-extrabold text-sm sm:text-base shadow-lg transition-all active:scale-95">
-                    Browse 5 Restaurants <i class="fa-solid fa-arrow-down ml-1.5"></i>
-                </a>
-                <a href="#mindful-note" class="px-7 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm sm:text-base backdrop-blur-sm transition-all">
-                    Mindful Eating Guide
-                </a>
+            <!-- Search / Filter Bar -->
+            <div class="mt-8 max-w-xl mx-auto">
+                <div class="relative flex items-center bg-white rounded-2xl shadow-xl p-1.5 border border-emerald-200/60">
+                    <i class="fa-solid fa-magnifying-glass text-emerald-600 pl-4 pr-2 text-base"></i>
+                    <input type="text" id="hub-search" placeholder="Search by restaurant, branch (e.g. Cavite, MOA), or cuisine..."
+                           class="w-full py-2.5 pr-3 text-sm sm:text-base text-slate-800 placeholder-slate-400 bg-transparent outline-none">
+                    <button id="clear-search-btn" type="button" class="hidden px-3 py-1.5 mr-1 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 hover:text-slate-700 transition-colors">
+                        Clear
+                    </button>
+                </div>
+                <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs">
+                    <span class="text-emerald-100/80 font-medium">Quick filters:</span>
+                    <button type="button" onclick="applyQuickFilter('')" class="quick-filter px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white font-semibold transition-colors">All (4)</button>
+                    <button type="button" onclick="applyQuickFilter('Buffet')" class="quick-filter px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white font-semibold transition-colors">Buffet</button>
+                    <button type="button" onclick="applyQuickFilter('Cavite')" class="quick-filter px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white font-semibold transition-colors">Cavite</button>
+                    <button type="button" onclick="applyQuickFilter('Metro Manila')" class="quick-filter px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white font-semibold transition-colors">Metro Manila</button>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== 3. ALPHABETICAL MENU BUTTONS / CARDS GRID ==================== -->
+    <!-- ==================== 3. ALPHABETICAL 4-RESTAURANT DIRECTORY GRID ==================== -->
     <main id="directory" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-        <div class="text-center max-w-2xl mx-auto mb-12">
-            <span class="inline-block px-3.5 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold uppercase tracking-wider mb-3">
-                Alphabetical Directory (A–Z)
-            </span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">
-                Choose a GO Foods Restaurant
-            </h2>
-            <p class="mt-2.5 text-slate-600 text-sm sm:text-base">
-                Tap any card below to open its full menu showcase, bill estimator, branch directions, and reservation portal.
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+                <span class="inline-block px-3.5 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold uppercase tracking-wider mb-2">
+                    Official Directory (A–Z)
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">
+                    Partner Restaurants
+                </h2>
+            </div>
+            <p id="results-count" class="text-sm font-semibold text-emerald-700 bg-emerald-50 px-4 py-2 rounded-full border border-emerald-200 w-fit">
+                Showing 4 of 4 restaurants
             </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Card 1: GO Abe Buffet -->
-            <a href="go-abe-buffet.html" class="group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-400 transition-all duration-300 flex flex-col">
+        <!-- Restaurant Cards Grid (Populated & Filterable via JS) -->
+        <div id="restaurants-grid" class="grid sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8">
+            <!-- 1. GO Abe Buffet -->
+            <a href="go-abebuffet.html"
+               data-search="go abe buffet all-you-can-eat asian filipino buffet kawit cavite angeles pampanga"
+               class="restaurant-card group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-500 transition-all duration-300 flex flex-col">
                 <div class="flex items-start justify-between gap-3 mb-5">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-100 to-apple-100 text-emerald-700 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                         <i class="fa-solid fa-utensils"></i>
                     </div>
-                    <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-900 text-[11px] font-bold">
-                        Buffet Plus
+                    <span class="px-3 py-1 rounded-full bg-apple-100 text-apple-600 text-[11px] font-extrabold uppercase tracking-wide">
+                        Asian &amp; Filipino Buffet
                     </span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
                     GO Abe Buffet
                 </h3>
-                <p class="mt-2 text-sm font-medium text-slate-600 leading-relaxed flex-1">
-                    Filipino &amp; International Buffet Plus featuring 8 curated live stations and family dining spreads.
+                <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed flex-1">
+                    All-You-Can-Eat Asian &amp; Filipino Buffet featuring 8 live stations, sizzling grills, and generous family dining spreads.
                 </p>
-                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                    <i class="fa-solid fa-location-dot text-lavender-600"></i>
-                    <span>Kawit, Cavite &amp; Angeles City, Pampanga</span>
+                <div class="mt-5 flex flex-wrap gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Kawit, Cavite
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Angeles, Pampanga
+                    </span>
                 </div>
-                <span class="mt-4 inline-flex items-center justify-center w-full py-3 rounded-xl bg-emerald-600 group-hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">
+                <span class="mt-6 inline-flex items-center justify-center w-full py-3.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition-colors">
                     Open Restaurant →
                 </span>
             </a>
 
-            <!-- Card 2: GO Buffet 101 -->
-            <a href="go-buffet-101.html" class="group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-400 transition-all duration-300 flex flex-col">
+            <!-- 2. GO Buffet 101 -->
+            <a href="go-buffet101.html"
+               data-search="go buffet 101 international buffet experience moa glorietta 2 robinsons magnolia metro manila makati pasay qc"
+               class="restaurant-card group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-500 transition-all duration-300 flex flex-col">
                 <div class="flex items-start justify-between gap-3 mb-5">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lavender-100 to-emerald-50 text-lavender-700 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                         <i class="fa-solid fa-globe"></i>
                     </div>
-                    <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-[11px] font-bold">
+                    <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-[11px] font-extrabold uppercase tracking-wide">
                         International Buffet
                     </span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
                     GO Buffet 101
                 </h3>
-                <p class="mt-2 text-sm font-medium text-slate-600 leading-relaxed flex-1">
-                    Premier International Buffet with 100+ dishes, 3+1 Birthday promo, and live carving stations.
+                <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed flex-1">
+                    International Buffet Experience with 100+ dishes, live carving &amp; sashimi stations, and the 3+1 birthday promo.
                 </p>
-                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                    <i class="fa-solid fa-location-dot text-lavender-600"></i>
-                    <span>MOA, Glorietta 2, Robinsons Magnolia</span>
+                <div class="mt-5 flex flex-wrap gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> MOA
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Glorietta 2
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Robinsons Magnolia
+                    </span>
                 </div>
-                <span class="mt-4 inline-flex items-center justify-center w-full py-3 rounded-xl bg-emerald-600 group-hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">
+                <span class="mt-6 inline-flex items-center justify-center w-full py-3.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition-colors">
                     Open Restaurant →
                 </span>
             </a>
 
-            <!-- Card 3: GO Crab Bites -->
-            <a href="go-crab-bites.html" class="group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-400 transition-all duration-300 flex flex-col">
+            <!-- 3. GO Crab Bites -->
+            <a href="go-crabbites.html"
+               data-search="go crab bites seafood crab bites party trays cavite metro manila"
+               class="restaurant-card group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-500 transition-all duration-300 flex flex-col">
                 <div class="flex items-start justify-between gap-3 mb-5">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-100 to-apple-100 text-emerald-700 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                         <i class="fa-solid fa-shrimp"></i>
                     </div>
-                    <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-900 text-[11px] font-bold">
-                        Seafood Snacks
+                    <span class="px-3 py-1 rounded-full bg-apple-100 text-apple-600 text-[11px] font-extrabold uppercase tracking-wide">
+                        Seafood &amp; Party Trays
                     </span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
                     GO Crab Bites
                 </h3>
-                <p class="mt-2 text-sm font-medium text-slate-600 leading-relaxed flex-1">
-                    Signature Crab Bites &amp; Party Trays tossed in savory glazes with house-made dipping sauces.
+                <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed flex-1">
+                    Seafood, Crab Bites &amp; Party Trays tossed in signature savory glazes with house-made dipping sauces.
                 </p>
-                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                    <i class="fa-solid fa-location-dot text-lavender-600"></i>
-                    <span>Cavite &amp; Metro Manila</span>
+                <div class="mt-5 flex flex-wrap gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Cavite
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Metro Manila
+                    </span>
                 </div>
-                <span class="mt-4 inline-flex items-center justify-center w-full py-3 rounded-xl bg-emerald-600 group-hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">
+                <span class="mt-6 inline-flex items-center justify-center w-full py-3.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition-colors">
                     Open Restaurant →
                 </span>
             </a>
 
-            <!-- Card 4: GO Kubyertos -->
-            <a href="go-kubyertos.html" class="group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-400 transition-all duration-300 flex flex-col">
+            <!-- 4. GO Kubyertos -->
+            <a href="go-kubyertos.html"
+               data-search="go kubyertos mindful filipino comfort food bilao cavite metro manila silog"
+               class="restaurant-card group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-500 transition-all duration-300 flex flex-col">
                 <div class="flex items-start justify-between gap-3 mb-5">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lavender-100 to-apple-100 text-emerald-800 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
                         <i class="fa-solid fa-bowl-rice"></i>
                     </div>
-                    <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">
-                        Filipino Comfort
+                    <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-extrabold uppercase tracking-wide">
+                        Filipino Comfort &amp; Bilao
                     </span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
                     GO Kubyertos
                 </h3>
-                <p class="mt-2 text-sm font-medium text-slate-600 leading-relaxed flex-1">
-                    Elevated Filipino Comfort Food featuring all-day silogs, heirloom ulam, and sharing bilao trays.
+                <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed flex-1">
+                    Mindful Filipino Comfort Food &amp; Bilao featuring all-day silogs, heirloom ulam, and sharing platters.
                 </p>
-                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                    <i class="fa-solid fa-location-dot text-lavender-600"></i>
-                    <span>Cavite &amp; Metro Manila</span>
-                </div>
-                <span class="mt-4 inline-flex items-center justify-center w-full py-3 rounded-xl bg-emerald-600 group-hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">
-                    Open Restaurant →
-                </span>
-            </a>
-
-            <!-- Card 5: GO RSM La Terrazza -->
-            <a href="go-rsm-la-terrazza.html" class="group rounded-3xl bg-white border border-emerald-100 p-6 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 hover:border-emerald-400 transition-all duration-300 flex flex-col">
-                <div class="flex items-start justify-between gap-3 mb-5">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-100 to-lavender-100 text-emerald-800 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-mountain-sun"></i>
-                    </div>
-                    <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-[11px] font-bold">
-                        Ridge Heritage Grill
+                <div class="mt-5 flex flex-wrap gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Cavite
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lavender-50 text-lavender-700 border border-lavender-200 text-xs font-semibold">
+                        <i class="fa-solid fa-location-dot text-[11px]"></i> Metro Manila
                     </span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
-                    GO RSM La Terrazza
-                </h3>
-                <p class="mt-2 text-sm font-medium text-slate-600 leading-relaxed flex-1">
-                    Scenic Tagaytay Heritage Grill serving signature Bulalo, charcoal-grilled catches, and fresh produce.
-                </p>
-                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                    <i class="fa-solid fa-location-dot text-lavender-600"></i>
-                    <span>Tagaytay City</span>
-                </div>
-                <span class="mt-4 inline-flex items-center justify-center w-full py-3 rounded-xl bg-emerald-600 group-hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">
+                <span class="mt-6 inline-flex items-center justify-center w-full py-3.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition-colors">
                     Open Restaurant →
                 </span>
             </a>
         </div>
+
+        <!-- Empty Search State -->
+        <div id="no-results" class="hidden text-center py-12 px-4 rounded-3xl bg-white border border-dashed border-emerald-200 mt-6">
+            <i class="fa-solid fa-magnifying-glass text-3xl text-emerald-400 mb-3"></i>
+            <h3 class="font-serif text-xl font-bold text-slate-900">No matching restaurants found</h3>
+            <p class="text-sm text-slate-500 mt-1">Try searching for "Buffet", "Cavite", "MOA", "Seafood", or "Filipino".</p>
+            <button type="button" onclick="applyQuickFilter('')" class="mt-4 px-5 py-2 rounded-full bg-emerald-600 text-white text-sm font-bold hover:bg-emerald-700 transition-colors">
+                Show All Restaurants
+            </button>
+        </div>
     </main>
 
-    <!-- ==================== 4. COMPACT MINDFUL EATING REMINDER BANNER ==================== -->
-    <section id="mindful-note" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-14">
-        <div class="rounded-3xl bg-lavender-50 border border-lavender-200 p-6 sm:p-8 shadow-sm">
-            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-                <div class="w-12 h-12 rounded-2xl bg-lavender-100 text-lavender-700 flex items-center justify-center text-2xl shrink-0">
+    <!-- ==================== 4. MINDFUL EATING & GOOD FOOD GUIDE BANNER ==================== -->
+    <section id="mindful-note" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="rounded-3xl bg-lavender-100/70 border border-lavender-300/60 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+                <div class="w-14 h-14 rounded-2xl bg-white text-lavender-700 border border-lavender-200 flex items-center justify-center text-2xl shadow-sm shrink-0">
                     <i class="fa-solid fa-heart-pulse"></i>
                 </div>
                 <div class="space-y-1.5">
                     <div class="flex flex-wrap items-center gap-2">
-                        <h3 class="font-serif text-lg sm:text-xl font-bold text-emerald-950">Good Food Guide &amp; Mindful Eating</h3>
-                        <span class="px-2.5 py-0.5 rounded-full bg-white text-lavender-700 border border-lavender-200 text-[10px] font-bold uppercase tracking-wider">Pinggang Pinoy</span>
+                        <h3 class="font-serif text-xl font-bold text-emerald-950">Mindful Eating &amp; Good Food Guide</h3>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white text-lavender-700 border border-lavender-200 text-[10px] font-extrabold uppercase tracking-wider">Pinggang Pinoy</span>
                     </div>
                     <p class="text-sm text-slate-700 leading-relaxed">
-                        Enjoy every meal using the <strong>Half-Quarter-Quarter</strong> balance: <strong>½ plate vegetables &amp; fruits</strong>, <strong>¼ lean protein</strong>, and <strong>¼ smart carbs</strong>. Savor favorites in moderation and consult a licensed Registered Nutritionist-Dietitian (RND) for personalized dietary guidance.
+                        Celebrate every meal with the <strong>Half-Quarter-Quarter</strong> plate balance: fill <strong>½ your plate with vegetables &amp; fruits</strong>, <strong>¼ with lean protein</strong>, and <strong>¼ with smart carbs</strong>. Enjoy your favorites in moderation and consult a licensed Registered Nutritionist-Dietitian (RND) for personalized dietary guidance.
                     </p>
                 </div>
             </div>
@@ -309,10 +342,10 @@
     <footer class="bg-emerald-950 text-emerald-100/80 border-t border-white/10 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
             <div class="flex items-center gap-2.5">
-                <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-xs">
+                <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-apple-500 flex items-center justify-center text-white font-extrabold text-xs">
                     GO
                 </span>
-                <span class="font-semibold text-white">GO Foods — Restaurant Menu Hub</span>
+                <span class="font-semibold text-white">GO Foods Hub — Curated Restaurant Directory</span>
             </div>
             <p class="text-emerald-200/70">© 2026 GO Foods. All rights reserved.</p>
         </div>
@@ -320,7 +353,7 @@
 
     <!-- ==================== JAVASCRIPT ==================== -->
     <script>
-        // Toggle Burger Menu Drawer on Desktop & Mobile
+        // Toggle Burger Menu Drawer (Desktop & Mobile)
         const burgerBtn = document.getElementById('burger-menu-btn');
         const burgerDrawer = document.getElementById('burger-menu-drawer');
 
@@ -329,7 +362,6 @@
             burgerBtn.setAttribute('aria-expanded', String(!isHidden));
         });
 
-        // Close drawer when a link is clicked
         document.querySelectorAll('.drawer-link').forEach(link => {
             link.addEventListener('click', () => {
                 burgerDrawer.classList.add('hidden');
@@ -337,12 +369,50 @@
             });
         });
 
-        // Close drawer when pressing Escape
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && !burgerDrawer.classList.contains('hidden')) {
                 burgerDrawer.classList.add('hidden');
                 burgerBtn.setAttribute('aria-expanded', 'false');
             }
+        });
+
+        // Search & Filter Functionality
+        const searchInput = document.getElementById('hub-search');
+        const clearBtn = document.getElementById('clear-search-btn');
+        const cards = document.querySelectorAll('.restaurant-card');
+        const resultsCount = document.getElementById('results-count');
+        const noResults = document.getElementById('no-results');
+
+        function filterRestaurants() {
+            const query = searchInput.value.trim().toLowerCase();
+            let visible = 0;
+
+            clearBtn.classList.toggle('hidden', query.length === 0);
+
+            cards.forEach(card => {
+                const haystack = card.getAttribute('data-search') || '';
+                const match = haystack.includes(query);
+                card.classList.toggle('hidden', !match);
+                if (match) visible++;
+            });
+
+            resultsCount.textContent = `Showing ${visible} of ${cards.length} restaurants`;
+            noResults.classList.toggle('hidden', visible > 0);
+        }
+
+        function applyQuickFilter(term) {
+            searchInput.value = term;
+            filterRestaurants();
+            if (term) {
+                document.getElementById('directory').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        searchInput.addEventListener('input', filterRestaurants);
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            filterRestaurants();
+            searchInput.focus();
         });
     </script>
 </body>
