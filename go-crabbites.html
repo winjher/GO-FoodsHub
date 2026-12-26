@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO Foods | GO Crab Bites — Crispy Seafood Snacks & Party Trays</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            850: '#065f46',
+                            950: '#022c22',
+                        },
+                        apple: {
+                            100: '#ecfccb',
+                            400: '#a3e635',
+                            500: '#84cc16',
+                            600: '#65a30d',
+                        },
+                        lavender: {
+                            50: '#faf5ff',
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7e22ce',
+                        },
+                        cream: {
+                            50: '#fffdf7',
+                            100: '#fef9e7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream-50 text-slate-800 antialiased selection:bg-apple-400 selection:text-emerald-950">
+
+    <!-- ==================== 1. HEADER / NAVBAR ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-emerald-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
+                        GO
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-sm font-bold text-emerald-700 tracking-wide uppercase">GO Foods</span>
+                        <span class="block text-lg font-extrabold text-slate-900 -mt-1">GO Crab <span class="text-lavender-600">Bites</span></span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-semibold text-slate-600">
+                    <a href="#menu" class="hover:text-emerald-600 transition-colors">Menu</a>
+                    <a href="#estimator" class="hover:text-emerald-600 transition-colors">Bundles & Prices</a>
+                    <a href="#nutrition" class="hover:text-emerald-600 transition-colors flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-apple-500"></span> Nutrition & Mindful Eating
+                    </a>
+                    <a href="#locations" class="hover:text-emerald-600 transition-colors">Locations</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#order" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md hover:shadow-lg transition-all active:scale-95">
+                        Order / Reserve
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-emerald-100 bg-white px-4 py-4 space-y-2 shadow-lg">
+            <a href="#menu" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Menu Showcase</a>
+            <a href="#estimator" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Bundles & Prices</a>
+            <a href="#nutrition" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-emerald-700 hover:bg-emerald-50">Nutrition & Mindful Eating</a>
+            <a href="#locations" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Locations & Directions</a>
+            <a href="#order" class="mobile-link block w-full text-center mt-2 px-5 py-3 rounded-xl bg-emerald-600 text-white font-bold shadow">Order / Reserve Now</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-800 text-white">
+        <!-- Ambient Glow Blobs -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-apple-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-lavender-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-apple-400 text-xs sm:text-sm font-semibold">
+                        <span>🦀 Crispy • Savory • Freshly Cooked</span>
+                        <span class="text-white/40">|</span>
+                        <span class="text-lavender-200">Cavite & Metro Manila</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        GO Crab Bites <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-apple-400 via-lime-200 to-lavender-200">
+                            Crispy Seafood Snacks
+                        </span>
+                        & Party Trays
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-emerald-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Golden-crunchy crab bites tossed in signature savory glazes, paired with house-made dipping sauces, rice meal combos, and crowd-pleasing party trays made fresh for every craving.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#order" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-apple-500 hover:bg-apple-400 text-emerald-950 font-extrabold text-base shadow-lg shadow-apple-500/25 transition-all active:scale-95 text-center">
+                            Order / Pre-Order Now
+                        </a>
+                        <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition-all text-center">
+                            Explore Full Menu
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-apple-400">12+</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Signature Items</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-lavender-200">₱99+</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Solo Snack Cup</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">2</div>
+                            <div class="text-xs sm:text-sm text-emerald-200">Pickup & Dine Hubs</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-emerald-900/50">
+                        <img src="https://placehold.co/800x650/065f46/ecfccb?text=GO+Crab+Bites%0ACrispy+Seafood+Trays"
+                             alt="GO Crab Bites crispy seafood snack platter"
+                             class="w-full h-72 sm:h-96 object-cover"
+                             onerror="this.src='https://placehold.co/800x650/065f46/ecfccb?text=GO+Crab+Bites'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 inset-x-0 p-6 flex items-end justify-between gap-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 rounded-full bg-lavender-600 text-white text-xs font-bold mb-2">Freshly Fried to Order</span>
+                                <p class="text-white font-bold text-lg">Daily: 10:00 AM – 9:00 PM</p>
+                                <p class="text-emerald-200 text-sm">Same-day party tray pickup</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="block text-xs text-apple-400 font-semibold uppercase">Party Trays</span>
+                                <span class="block text-xs text-white/80">Good for 4–25 pax</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. MENU SHOWCASE (FILTERABLE) ==================== -->
+    <section id="menu" class="py-16 sm:py-24 bg-cream-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Crispy Favorites
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    GO Crab Bites Menu Showcase
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Browse our signature crab bites, crowd-ready party trays, rice meal combos, house dips, and refreshing drinks.
+                </p>
+            </div>
+
+            <!-- Filter Pills -->
+            <div id="menu-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+                <button data-filter="all" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-emerald-600 text-white shadow-sm transition-all">
+                    All Items
+                </button>
+                <button data-filter="bites" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Signature Bites
+                </button>
+                <button data-filter="trays" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Party Trays
+                </button>
+                <button data-filter="meals" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Rice Meals & Combos
+                </button>
+                <button data-filter="sauces" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Sauces & Dips
+                </button>
+                <button data-filter="drinks" class="menu-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 transition-all">
+                    Drinks
+                </button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. PRICING & PARTY TRAY ESTIMATOR ==================== -->
+    <section id="estimator" class="py-16 sm:py-24 bg-white border-y border-emerald-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-apple-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Plan Your Feast
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Pricing & Party Tray Estimator
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Hosting a barkada night, birthday, or office merienda? Estimate your bundle total in seconds.
+                </p>
+            </div>
+
+            <div class="rounded-3xl bg-gradient-to-br from-emerald-50 via-white to-lavender-50 border border-emerald-200 p-6 sm:p-10 shadow-lg">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Controls -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="est-bundle" class="block text-sm font-bold text-slate-700 mb-2">Bundle / Tray Size</label>
+                                <select id="est-bundle" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-medium">
+                                    <option value="399" data-label="Barkada Box (4–5 pax)">Barkada Box (4–5 pax) — ₱399</option>
+                                    <option value="749" data-label="Family Party Tray (8–10 pax)" selected>Family Party Tray (8–10 pax) — ₱749</option>
+                                    <option value="1299" data-label="Fiesta Crab Tray (15–18 pax)">Fiesta Crab Tray (15–18 pax) — ₱1,299</option>
+                                    <option value="1899" data-label="Mega Office Tray (22–25 pax)">Mega Office Tray (22–25 pax) — ₱1,899</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="est-qty" class="block text-sm font-bold text-slate-700 mb-2">Number of Trays</label>
+                                <input type="number" id="est-qty" min="1" max="20" value="1" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div>
+                                <label for="est-guests" class="block text-sm font-bold text-slate-700 mb-2">Estimated Guests (for per-pax)</label>
+                                <input type="number" id="est-guests" min="1" max="200" value="8" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div>
+                                <label for="est-drinks" class="block text-sm font-bold text-slate-700 mb-2">Add-On Pitchers / Drinks <span class="text-slate-500 font-normal">(₱65 ea)</span></label>
+                                <input type="number" id="est-drinks" min="0" max="50" value="2" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="est-sauces" class="block text-sm font-bold text-slate-700 mb-2">Extra House Dip Cups <span class="text-slate-500 font-normal">(Garlic Butter, Salted Egg, Spicy Vinegar — ₱35 ea)</span></label>
+                                <input type="number" id="est-sauces" min="0" max="50" value="3" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none font-bold text-slate-900">
+                            </div>
+                        </div>
+
+                        <!-- Senior / PWD Toggle -->
+                        <label class="flex items-center gap-3 p-4 rounded-2xl bg-white border border-emerald-200 cursor-pointer hover:bg-emerald-50/50 transition-colors">
+                            <input type="checkbox" id="est-discount" class="w-5 h-5 rounded accent-emerald-600 cursor-pointer">
+                            <div>
+                                <span class="block text-sm font-bold text-slate-900">Apply Senior Citizen / PWD 20% Discount</span>
+                                <span class="block text-xs text-slate-500">Applies to eligible individual portion with valid Philippine ID upon pickup or dine-in.</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <!-- Summary Panel -->
+                    <div class="lg:col-span-5 rounded-2xl bg-emerald-950 text-white p-6 sm:p-7 shadow-xl">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-apple-400 mb-4">Estimated Order Breakdown</h3>
+                        <div class="space-y-3 text-sm border-b border-white/15 pb-4 mb-4">
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200" id="sum-tray-label">1 × Family Party Tray</span>
+                                <span class="font-semibold shrink-0" id="sum-tray-total">₱749.00</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Add-on Drinks (<span id="sum-drinks-qty">2</span> × ₱65)</span>
+                                <span class="font-semibold shrink-0" id="sum-drinks-total">₱130.00</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-emerald-200">Extra Dips (<span id="sum-sauces-qty">3</span> × ₱35)</span>
+                                <span class="font-semibold shrink-0" id="sum-sauces-total">₱105.00</span>
+                            </div>
+                            <div id="sum-discount-row" class="hidden flex justify-between gap-2 text-apple-400">
+                                <span>Senior / PWD Discount (20%)</span>
+                                <span class="font-semibold shrink-0" id="sum-discount-val">-₱196.80</span>
+                            </div>
+                        </div>
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-base font-bold text-white">Estimated Total</span>
+                            <span class="text-3xl font-extrabold text-apple-400" id="sum-grand-total">₱984.00</span>
+                        </div>
+                        <div class="flex items-center justify-between text-xs text-emerald-200 mb-5">
+                            <span>Approx. cost per guest:</span>
+                            <span class="font-bold text-white" id="sum-per-pax">₱123.00 / pax</span>
+                        </div>
+                        <a href="#order" class="block w-full py-3.5 rounded-xl bg-apple-500 hover:bg-apple-400 text-emerald-950 font-extrabold text-center transition-colors">
+                            Proceed to Pre-Order →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. NUTRITION GUIDE & MINDFUL DINING ==================== -->
+    <section id="nutrition" class="py-16 sm:py-24 bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-apple-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-lavender-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-apple-500/20 text-apple-400 border border-apple-400/30 text-xs font-bold uppercase tracking-wider mb-3">
+                    Wellness & Mindful Eating
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold">
+                    Nutrition Guide & Mindful Dining
+                </h2>
+                <p class="mt-3 text-emerald-100 text-base sm:text-lg">
+                    Enjoy crispy seafood snacks responsibly. Learn smart portion tips, check shellfish allergy reminders, ask instant dietary questions, or book a consultation with a referred Registered Nutritionist-Dietitian (RND).
+                </p>
+            </div>
+
+            <!-- Portion & Pairing Guide Banner -->
+            <div class="rounded-3xl bg-white/10 backdrop-blur-sm border border-white/15 p-6 sm:p-8 mb-12 grid lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-5">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-apple-400 mb-2">Smart Portion & Pairing Guide</h3>
+                    <p class="text-sm text-emerald-100 leading-relaxed">
+                        Crispy fried seafood tastes even better when balanced! Follow these three quick habits to enjoy every bite without overdoing oil or sodium.
+                    </p>
+                </div>
+                <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
+                    <div class="rounded-2xl bg-emerald-950/70 border border-apple-400/30 p-4 text-center">
+                        <div class="text-2xl mb-1">🥗</div>
+                        <div class="text-xs font-bold text-apple-400">Pair With Greens</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Add cucumber slices, coleslaw, or fresh calamansi to brighten rich flavors.</p>
+                    </div>
+                    <div class="rounded-2xl bg-emerald-950/70 border border-white/20 p-4 text-center">
+                        <div class="text-2xl mb-1">💧</div>
+                        <div class="text-xs font-bold text-white">Stay Hydrated</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Sip water or unsweetened iced tea instead of heavy sugary sodas.</p>
+                    </div>
+                    <div class="rounded-2xl bg-emerald-950/70 border border-lavender-400/30 p-4 text-center">
+                        <div class="text-2xl mb-1">⚠️</div>
+                        <div class="text-xs font-bold text-lavender-200">Watch Sodium & Allergens</div>
+                        <p class="text-[11px] text-emerald-200 mt-1">Dip lightly in salted egg or garlic sauces. Contains shellfish.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filterable Nutrition Cards -->
+            <div class="mb-16">
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-8">
+                    <button data-nutri-filter="all" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-apple-500 text-emerald-950 shadow transition-all">
+                        All Guides
+                    </button>
+                    <button data-nutri-filter="lighter" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Lighter & Grilled Picks
+                    </button>
+                    <button data-nutri-filter="protein" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        High-Protein Seafood
+                    </button>
+                    <button data-nutri-filter="allergy" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Shellfish & Allergy Awareness
+                    </button>
+                    <button data-nutri-filter="moderation" class="nutri-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 border border-white/15 transition-all">
+                        Moderation Tips for Fried Bites
+                    </button>
+                </div>
+
+                <div id="nutrition-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Interactive Q&A + Dietitian Referral Booking -->
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Quick-Ask Nutrition Q&A Widget -->
+                <div class="lg:col-span-5 rounded-3xl bg-white text-slate-800 p-6 sm:p-8 shadow-2xl">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-9 h-9 rounded-xl bg-lavender-100 text-lavender-700 flex items-center justify-center text-lg">💬</span>
+                        <div>
+                            <h3 class="text-xl font-extrabold text-slate-900">Quick-Ask Nutrition Q&A</h3>
+                            <p class="text-xs text-slate-500">Instant mindful advice for GO Crab Bites</p>
+                        </div>
+                    </div>
+
+                    <p class="text-sm text-slate-600 mb-3">Tap a preset question or type your own:</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <button type="button" onclick="answerNutritionQ('allergy')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-lavender-50 text-lavender-700 hover:bg-lavender-100 border border-lavender-200 transition-colors">
+                            I have shellfish allergies
+                        </button>
+                        <button type="button" onclick="answerNutritionQ('sodium')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 transition-colors">
+                            Low-sodium options?
+                        </button>
+                        <button type="button" onclick="answerNutritionQ('moderation')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-apple-100 text-emerald-900 hover:bg-lime-200 border border-lime-300 transition-colors">
+                            Best pairing for moderation?
+                        </button>
+                        <button type="button" onclick="answerNutritionQ('cholesterol')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200 transition-colors">
+                            Watching cholesterol?
+                        </button>
+                    </div>
+
+                    <form id="nutri-qa-form" class="flex gap-2 mb-4">
+                        <input type="text" id="nutri-qa-input" placeholder="Ask about calories, dips, allergies..." class="flex-1 min-w-0 px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                        <button type="submit" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shrink-0 transition-colors">
+                            Ask
+                        </button>
+                    </form>
+
+                    <div id="nutri-qa-result" class="rounded-2xl bg-gradient-to-br from-emerald-50 to-lavender-50 border border-emerald-200 p-4 text-sm space-y-2">
+                        <p class="font-bold text-emerald-900">🌿 Mindful Bite Tip</p>
+                        <p class="text-slate-600 leading-relaxed">
+                            Select any question above for quick, practical advice on enjoying GO Crab Bites as part of a balanced meal.
+                        </p>
+                    </div>
+                    <p class="text-[11px] text-slate-400 mt-3">
+                        *For general awareness only. Consult a healthcare professional or RND for medical nutrition therapy.
+                    </p>
+                </div>
+
+                <!-- Partner Registered Nutritionist-Dietitian (RND) Referral & Booking Form -->
+                <div class="lg:col-span-7 rounded-3xl bg-white text-slate-800 p-6 sm:p-8 shadow-2xl border-t-4 border-apple-500">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">🩺</span>
+                            <div>
+                                <h3 class="text-xl font-extrabold text-slate-900">Partner Dietitian (RND) Referral & Booking</h3>
+                                <p class="text-xs text-slate-500">Connect with a licensed Registered Nutritionist-Dietitian</p>
+                            </div>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold w-fit">
+                            Online & Onsite
+                        </span>
+                    </div>
+
+                    <form id="rnd-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="rnd-name" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                                <input type="text" id="rnd-name" required placeholder="e.g. Ana Reyes" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="rnd-contact" class="block text-xs font-bold text-slate-700 mb-1">Email or Phone Number *</label>
+                                <input type="text" id="rnd-contact" required placeholder="ana@email.com / 09XX XXX XXXX" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="rnd-mode" class="block text-xs font-bold text-slate-700 mb-1">Consultation Mode *</label>
+                                <select id="rnd-mode" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                                    <option value="Online Video Consultation">Online Video Consultation (Zoom / Meet)</option>
+                                    <option value="Onsite — Cavite Hub (Imus / Bacoor)">Onsite — Cavite Partner Hub</option>
+                                    <option value="Onsite — Metro Manila Hub">Onsite — Metro Manila Partner Hub</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rnd-date" class="block text-xs font-bold text-slate-700 mb-1">Preferred Date *</label>
+                                <input type="date" id="rnd-date" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="rnd-concern" class="block text-xs font-bold text-slate-700 mb-1">Primary Dietary Concern *</label>
+                            <select id="rnd-concern" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none text-sm">
+                                <option value="Shellfish / Seafood Allergy Guidance">Shellfish / Seafood Allergy Guidance</option>
+                                <option value="Heart-Healthy & Low-Sodium Eating">Heart-Healthy & Low-Sodium Eating</option>
+                                <option value="Weight Management & Snack Moderation">Weight Management & Snack Moderation</option>
+                                <option value="Balanced Family & Kids Meal Planning">Balanced Family & Kids Meal Planning</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" id="rnd-submit-btn" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-700 hover:to-emerald-800 text-white font-extrabold text-sm sm:text-base shadow-lg transition-all active:scale-[0.99]">
+                            Book Dietitian Consultation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. LOCATIONS & DIRECTIONS ==================== -->
+    <section id="locations" class="py-16 sm:py-24 bg-cream-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold uppercase tracking-wider mb-3">
+                    Pickup & Dine-In Hubs
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Locations, How to Get There & Directions
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    Switch between our Cavite and Metro Manila hubs for commute tips, parking notes, and map links.
+                </p>
+            </div>
+
+            <!-- Branch Switcher -->
+            <div class="flex justify-center mb-8">
+                <div class="inline-flex p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <button id="tab-cavite" onclick="switchHub('cavite')" class="hub-tab px-5 sm:px-6 py-3 rounded-xl text-sm font-bold bg-emerald-600 text-white shadow transition-all">
+                        📍 Cavite (Imus / Bacoor)
+                    </button>
+                    <button id="tab-manila" onclick="switchHub('manila')" class="hub-tab px-5 sm:px-6 py-3 rounded-xl text-sm font-bold text-slate-600 hover:text-emerald-700 transition-all">
+                        📍 Metro Manila Hub
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hub 1: Cavite (Imus / Bacoor) -->
+            <div id="hub-cavite" class="hub-panel grid lg:grid-cols-12 gap-8 bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Pickup & Dine-In</span>
+                        <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-800 text-xs font-bold">Free Street & Lot Parking</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">GO Crab Bites — Cavite Hub</h3>
+                    <p class="text-slate-600 font-medium">
+                        📌 Aguinaldo Highway, Near Imus–Bacoor Boundary, Cavite
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm bg-cream-50 p-4 rounded-2xl border border-emerald-100">
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Operating Hours</span>
+                            <span class="font-semibold text-slate-800">Daily: 10:00 AM – 9:00 PM</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Parking Note</span>
+                            <span class="font-semibold text-slate-800">Dedicated pickup bays & motorcycle slots</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>From Imus / Dasmariñas:</strong> Take any jeep or bus heading north along Aguinaldo Hwy and alight near the Imus–Bacoor commercial strip.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Via Bacoor / CAVITEX:</strong> Head south via Aguinaldo Highway or Molino Blvd; quick 10–15 minute ride with clear storefront signage.</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Imus+Bacoor+Aguinaldo+Highway+Cavite" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow transition-all">
+                            Open in Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="w-full h-72 sm:h-full min-h-[280px] rounded-2xl overflow-hidden bg-emerald-50 border border-emerald-200 relative">
+                        <img src="https://placehold.co/700x500/ecfdf5/065f46?text=Map:+Cavite+Hub%0AImus+%2F+Bacoor+Area"
+                             alt="Cavite pickup hub map preview"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hub 2: Metro Manila -->
+            <div id="hub-manila" class="hub-panel hidden grid lg:grid-cols-12 gap-8 bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-slate-200">
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-700 text-xs font-bold">Express Pickup</span>
+                        <span class="px-3 py-1 rounded-full bg-apple-100 text-emerald-800 text-xs font-bold">Rider-Friendly Bay</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">GO Crab Bites — Metro Manila Hub</h3>
+                    <p class="text-slate-600 font-medium">
+                        📌 South Metro Commercial Strip, Parañaque / Las Piñas Corridor, Metro Manila
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm bg-lavender-50/60 p-4 rounded-2xl border border-lavender-100">
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Operating Hours</span>
+                            <span class="font-semibold text-slate-800">Daily: 10:30 AM – 9:30 PM</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Parking Note</span>
+                            <span class="font-semibold text-slate-800">Paid mall parking & quick drive-up pickup</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-lavender-100 text-lavender-700 font-bold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>From PITX / MOA:</strong> Take a UV Express or bus heading south toward Sucat/Alabang-Zapote Road.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-lavender-100 text-lavender-700 font-bold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Private Car / Ride-Hailing:</strong> Pin our hub near the main commercial driveway for hassle-free party tray pickup.</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Paranaque+Las+Pinas+Metro+Manila" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-lavender-600 hover:bg-lavender-700 text-white font-bold shadow transition-all">
+                            Open in Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="w-full h-72 sm:h-full min-h-[280px] rounded-2xl overflow-hidden bg-lavender-50 border border-lavender-200 relative">
+                        <img src="https://placehold.co/700x500/f3e8ff/6b21a8?text=Map:+Metro+Manila+Hub%0ASouth+Metro+Pickup"
+                             alt="Metro Manila pickup hub map preview"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. ORDER / PRE-ORDER & TABLE RESERVATION ==================== -->
+    <section id="order" class="py-16 sm:py-24 bg-white border-t border-emerald-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Fast & Easy
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Order / Pre-Order & Table Reservation
+                </h2>
+                <p class="mt-3 text-slate-600 text-base">
+                    Reserve a dine-in table or pre-order fresh party trays for pickup. You'll receive an instant <strong class="text-emerald-700">GCB-XXXXXX</strong> reference number.
+                </p>
+            </div>
+
+            <form id="order-form" class="rounded-3xl bg-cream-50 border border-emerald-200 p-6 sm:p-10 shadow-lg space-y-6">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="ord-name" class="block text-sm font-bold text-slate-700 mb-1.5">Full Name *</label>
+                        <input type="text" id="ord-name" required placeholder="e.g. Marco Cruz" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="ord-phone" class="block text-sm font-bold text-slate-700 mb-1.5">Mobile Number *</label>
+                        <input type="tel" id="ord-phone" required placeholder="09XX XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="ord-email" class="block text-sm font-bold text-slate-700 mb-1.5">Email Address *</label>
+                        <input type="email" id="ord-email" required placeholder="marco@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div>
+                        <label for="ord-type" class="block text-sm font-bold text-slate-700 mb-1.5">Order Type *</label>
+                        <select id="ord-type" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                            <option value="Party Tray Pre-Order (Pickup)">Party Tray Pre-Order (Pickup)</option>
+                            <option value="Dine-In Table Reservation">Dine-In Table Reservation</option>
+                            <option value="Express Snack Pickup">Express Snack Pickup</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="ord-branch" class="block text-sm font-bold text-slate-700 mb-1.5">Preferred Hub *</label>
+                        <select id="ord-branch" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                            <option value="Cavite Hub (Imus / Bacoor)">Cavite Hub (Imus / Bacoor)</option>
+                            <option value="Metro Manila Hub">Metro Manila Hub</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="ord-date" class="block text-sm font-bold text-slate-700 mb-1.5">Pickup / Reservation Date *</label>
+                        <input type="date" id="ord-date" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="ord-details" class="block text-sm font-bold text-slate-700 mb-1.5">Order Items / Special Requests *</label>
+                        <textarea id="ord-details" rows="3" required placeholder="e.g. 1 Family Party Tray (Garlic Butter + Spicy Vinegar), 2 Iced Tea Pitchers, less salt please..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none resize-none"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" id="ord-submit-btn" class="w-full py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base shadow-lg hover:shadow-xl transition-all active:scale-[0.99]">
+                    Confirm Order / Reservation
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-400 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-600 to-apple-500 flex items-center justify-center text-white font-extrabold text-sm">
+                            GO
+                        </div>
+                        <span class="text-white font-extrabold text-lg">GO Foods | GO Crab Bites</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Crispy, savory crab bites, seafood snacks, house-made dipping sauces, and party trays freshly prepared for Cavite and Metro Manila.
+                    </p>
+                    <p class="text-xs text-amber-300/90 mt-4 bg-white/5 border border-white/10 rounded-xl p-3 max-w-md">
+                        ⚠️ <strong>Shellfish Allergen Notice:</strong> Our signature crab bites and seafood items contain crustacean shellfish. Please inform our staff of any severe food allergies prior to ordering.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Quick Links</h4>
+                    <ul class="space-y-1.5 text-sm">
+                        <li><a href="#menu" class="hover:text-apple-400 transition-colors">Menu Showcase</a></li>
+                        <li><a href="#estimator" class="hover:text-apple-400 transition-colors">Bundles & Prices</a></li>
+                        <li><a href="#nutrition" class="hover:text-apple-400 transition-colors">Nutrition & Mindful Eating</a></li>
+                        <li><a href="#locations" class="hover:text-apple-400 transition-colors">Locations & Directions</a></li>
+                        <li><a href="#order" class="hover:text-apple-400 transition-colors">Order / Reserve</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3">Store Hours</h4>
+                    <p class="text-sm">Cavite Hub: 10:00 AM – 9:00 PM</p>
+                    <p class="text-sm">Metro Manila: 10:30 AM – 9:30 PM</p>
+                    <p class="text-xs text-slate-500 mt-3">Open Daily • Holidays Included</p>
+                </div>
+            </div>
+            <div class="mt-10 pt-6 border-t border-white/10 text-xs flex flex-col sm:flex-row items-center justify-between gap-2">
+                <span>© 2026 GO Foods | GO Crab Bites. All rights reserved.</span>
+                <span class="text-slate-500">Cavite (Imus / Bacoor) • Metro Manila</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-5 right-5 z-[100] max-w-sm w-full transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300">
+        <div class="bg-emerald-950 text-white border border-apple-400/50 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+            <span id="toast-icon" class="text-xl">✅</span>
+            <div class="flex-1 min-w-0">
+                <p id="toast-title" class="font-bold text-sm text-apple-400">Success</p>
+                <p id="toast-message" class="text-xs text-emerald-100 mt-0.5 leading-relaxed"></p>
+            </div>
+            <button onclick="hideToast()" class="text-slate-400 hover:text-white text-sm font-bold px-1">✕</button>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Hidden Google Apps Script endpoint constant (No visible Code.gs UI display)
+        const APPS_SCRIPT_URL = '';
+
+        // 1. Menu Items Data
+        const MENU_ITEMS = [
+            {
+                id: 1, category: 'bites', emoji: '🦀', name: 'Classic Crispy Crab Bites',
+                price: 99, badges: ['Best Seller', 'Shellfish'],
+                desc: 'Lightly battered crab bites fried to golden perfection. Served hot in a snack cup with choice of dip.'
+            },
+            {
+                id: 2, category: 'bites', emoji: '🧈', name: 'Garlic Butter Crab Bites',
+                price: 119, badges: ['Best Seller', 'Shellfish'],
+                desc: 'Tossed in aromatic roasted garlic butter and parsley for a rich, savory crunch.'
+            },
+            {
+                id: 3, category: 'bites', emoji: '🌶️', name: 'Chili Salted Egg Crab Bites',
+                price: 129, badges: ['Spicy', 'Shellfish'],
+                desc: 'Coated in creamy salted egg crumble with a kick of chili flakes and crispy curry leaves.'
+            },
+            {
+                id: 4, category: 'trays', emoji: '🍱', name: 'Barkada Crab Box (4–5 pax)',
+                price: 399, badges: ['Best Seller', 'Shellfish'],
+                desc: 'Mix of 2 signature crab bite flavors with 2 house-made dipping sauces.'
+            },
+            {
+                id: 5, category: 'trays', emoji: '🎉', name: 'Family Party Tray (8–10 pax)',
+                price: 749, badges: ['Best Seller', 'Shellfish'],
+                desc: 'Generous sharing tray featuring 3 flavors, fresh cucumber sides, and 4 dipping cups.'
+            },
+            {
+                id: 6, category: 'trays', emoji: '🔥', name: 'Fiesta Crab Tray (15–18 pax)',
+                price: 1299, badges: ['Shellfish', 'Spicy Option'],
+                desc: 'Made for celebrations! Four crispy crab bite flavors with assorted dips and lemon wedges.'
+            },
+            {
+                id: 7, category: 'meals', emoji: '🍚', name: 'Crab Bites + Java Rice Meal',
+                price: 149, badges: ['Shellfish'],
+                desc: 'Solo crispy crab bites served over fragrant java rice with cucumber-tomato side.'
+            },
+            {
+                id: 8, category: 'meals', emoji: '🥢', name: 'Spicy Seafood Duo Combo',
+                price: 189, badges: ['Spicy', 'Shellfish'],
+                desc: 'Half Classic & half Chili Salted Egg crab bites, steamed rice, and iced tea.'
+            },
+            {
+                id: 9, category: 'sauces', emoji: '🥣', name: 'Roasted Garlic Aioli Dip',
+                price: 35, badges: ['House Made'],
+                desc: 'Creamy, tangy garlic dip that pairs wonderfully with crispy seafood.'
+            },
+            {
+                id: 10, category: 'sauces', emoji: '🌶️', name: 'Spiced Cane Vinegar Dip',
+                price: 25, badges: ['Spicy'],
+                desc: 'Classic Filipino sukang pinakurat style dip—light, zesty, and cuts through richness.'
+            },
+            {
+                id: 11, category: 'drinks', emoji: '🍋', name: 'Calamansi Cucumber Cooler',
+                price: 65, badges: ['Lighter Pick'],
+                desc: 'Freshly chilled citrus-cucumber refresher—ideal for balancing savory seafood bites.'
+            },
+            {
+                id: 12, category: 'drinks', emoji: '🧊', name: 'House Brewed Iced Tea',
+                price: 55, badges: ['Best Seller'],
+                desc: 'Smooth, lightly sweetened black tea pitcher or solo cup served ice cold.'
+            }
+        ];
+
+        function badgeStyle(badge) {
+            if (badge === 'Best Seller') return 'bg-apple-100 text-emerald-900';
+            if (badge === 'Spicy' || badge === 'Spicy Option') return 'bg-red-50 text-red-700 border border-red-200';
+            if (badge === 'Shellfish') return 'bg-lavender-100 text-lavender-700';
+            return 'bg-emerald-50 text-emerald-700';
+        }
+
+        function renderMenu(filter = 'all') {
+            const grid = document.getElementById('menu-grid');
+            const items = filter === 'all' ? MENU_ITEMS : MENU_ITEMS.filter(i => i.category === filter);
+            grid.innerHTML = items.map(item => `
+                <article class="group rounded-3xl bg-white border border-slate-200 p-6 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col">
+                    <div class="flex items-start justify-between gap-2 mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-50 to-apple-100 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            ${item.emoji}
+                        </div>
+                        <span class="text-xl font-extrabold text-emerald-700">₱${item.price}</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900 mb-2">${item.name}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">${item.desc}</p>
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-slate-100">
+                        ${item.badges.map(b => `<span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${badgeStyle(b)}">${b}</span>`).join('')}
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        document.querySelectorAll('.menu-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.menu-filter-btn').forEach(b => {
+                    b.classList.remove('bg-emerald-600', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                btn.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
+                renderMenu(btn.dataset.filter);
+            });
+        });
+
+        // 2. Party Tray & Bundle Estimator
+        function updateEstimator() {
+            const bundleEl = document.getElementById('est-bundle');
+            const bundlePrice = parseFloat(bundleEl.value) || 0;
+            const bundleLabel = bundleEl.options[bundleEl.selectedIndex].dataset.label || 'Tray';
+            const qty = Math.max(1, parseInt(document.getElementById('est-qty').value, 10) || 1);
+            const guests = Math.max(1, parseInt(document.getElementById('est-guests').value, 10) || 1);
+            const drinks = Math.max(0, parseInt(document.getElementById('est-drinks').value, 10) || 0);
+            const sauces = Math.max(0, parseInt(document.getElementById('est-sauces').value, 10) || 0);
+            const applyDiscount = document.getElementById('est-discount').checked;
+
+            const trayTotal = bundlePrice * qty;
+            const drinksTotal = drinks * 65;
+            const saucesTotal = sauces * 35;
+            const subtotal = trayTotal + drinksTotal + saucesTotal;
+            const discountVal = applyDiscount ? subtotal * 0.20 : 0;
+            const grandTotal = subtotal - discountVal;
+            const perPax = grandTotal / guests;
+
+            const fmt = n => '₱' + n.toLocaleString('en-PH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('sum-tray-label').textContent = `${qty} × ${bundleLabel}`;
+            document.getElementById('sum-tray-total').textContent = fmt(trayTotal);
+            document.getElementById('sum-drinks-qty').textContent = drinks;
+            document.getElementById('sum-drinks-total').textContent = fmt(drinksTotal);
+            document.getElementById('sum-sauces-qty').textContent = sauces;
+            document.getElementById('sum-sauces-total').textContent = fmt(saucesTotal);
+
+            const discountRow = document.getElementById('sum-discount-row');
+            if (applyDiscount) {
+                discountRow.classList.remove('hidden');
+                document.getElementById('sum-discount-val').textContent = '-' + fmt(discountVal);
+            } else {
+                discountRow.classList.add('hidden');
+            }
+
+            document.getElementById('sum-grand-total').textContent = fmt(grandTotal);
+            document.getElementById('sum-per-pax').textContent = fmt(perPax) + ' / pax';
+        }
+
+        ['est-bundle', 'est-qty', 'est-guests', 'est-drinks', 'est-sauces', 'est-discount'].forEach(id => {
+            document.getElementById(id).addEventListener('input', updateEstimator);
+            document.getElementById(id).addEventListener('change', updateEstimator);
+        });
+
+        // 3. Nutrition Cards
+        const NUTRITION_CARDS = [
+            {
+                category: 'lighter',
+                tag: 'Lighter Pick',
+                title: 'Vinegar Dip + Cucumber',
+                desc: 'Swap heavy mayo dips for spiced cane vinegar and pair with crisp cucumber slices to cut richness.',
+                tip: 'Saves ~80–120 kcal per serving.'
+            },
+            {
+                category: 'protein',
+                tag: 'High-Protein',
+                title: 'Crab Bites Protein Boost',
+                desc: 'Seafood naturally provides lean protein to help you feel full and satisfied with smaller portions.',
+                tip: 'Share a box so everyone gets a balanced portion.'
+            },
+            {
+                category: 'allergy',
+                tag: 'Allergy Alert',
+                title: 'Shellfish Awareness',
+                desc: 'All signature crab bites contain crustacean shellfish and are fried in shared oil.',
+                tip: 'Severe allergy? Ask staff before ordering or consult an RND.'
+            },
+            {
+                category: 'moderation',
+                tag: 'Moderation',
+                title: 'Mindful Fried Bites',
+                desc: 'Enjoy crispy glazed bites slowly alongside plain rice and plenty of water or iced tea.',
+                tip: 'Lightly drizzle sauces instead of deep-dunking.'
+            }
+        ];
+
+        function renderNutrition(filter = 'all') {
+            const grid = document.getElementById('nutrition-grid');
+            const items = filter === 'all' ? NUTRITION_CARDS : NUTRITION_CARDS.filter(c => c.category === filter);
+            grid.innerHTML = items.map(c => `
+                <article class="rounded-3xl bg-white/10 backdrop-blur-sm border border-white/15 p-6 flex flex-col">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-apple-500/20 text-apple-400 text-[11px] font-bold mb-3">${c.tag}</span>
+                    <h4 class="text-lg font-extrabold text-white mb-2">${c.title}</h4>
+                    <p class="text-sm text-emerald-100 leading-relaxed mb-4 flex-1">${c.desc}</p>
+                    <p class="text-xs text-apple-400 bg-emerald-950/60 rounded-xl px-3 py-2">💡 ${c.tip}</p>
+                </article>
+            `).join('');
+        }
+
+        document.querySelectorAll('.nutri-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.nutri-filter-btn').forEach(b => {
+                    b.classList.remove('bg-apple-500', 'text-emerald-950', 'shadow');
+                    b.classList.add('bg-white/10', 'text-white', 'border', 'border-white/15');
+                });
+                btn.classList.remove('bg-white/10', 'text-white', 'border', 'border-white/15');
+                btn.classList.add('bg-apple-500', 'text-emerald-950', 'shadow');
+                renderNutrition(btn.dataset.nutriFilter);
+            });
+        });
+
+        // 4. Quick-Ask Nutrition Q&A
+        const QA_MAP = {
+            allergy: {
+                title: 'Shellfish Allergy Advisory',
+                text: 'Our crab bites contain crustacean shellfish and share fryers with seafood snacks. If you have a moderate or severe shellfish allergy, please avoid fried crab items and consult our partner RND for safe alternatives.'
+            },
+            sodium: {
+                title: 'Lower-Sodium Strategy',
+                text: 'Order Classic Crispy Crab Bites (sauce on the side), skip double salted-egg coating, use a light splash of spiced vinegar or calamansi, and hydrate with water or our Calamansi Cucumber Cooler.'
+            },
+            moderation: {
+                title: 'Best Pairing for Moderation',
+                text: 'Start with a small snack cup rather than a full rice combo, add fresh greens/cucumber on the side, and sip unsweetened iced tea. Chew slowly and savor the crunch!'
+            },
+            cholesterol: {
+                title: 'Watching Cholesterol?',
+                text: 'Enjoy a small sharing portion of crab bites occasionally alongside fiber-rich veggies, and skip creamy garlic aioli dips in favor of zesty calamansi or vinegar.'
+            }
+        };
+
+        function answerNutritionQ(key) {
+            const item = QA_MAP[key];
+            if (!item) return;
+            document.getElementById('nutri-qa-result').innerHTML = `
+                <p class="font-extrabold text-emerald-900">✅ ${item.title}</p>
+                <p class="text-slate-700 leading-relaxed">${item.text}</p>
+            `;
+        }
+
+        document.getElementById('nutri-qa-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const q = document.getElementById('nutri-qa-input').value.trim().toLowerCase();
+            if (!q) return;
+            if (q.includes('allerg') || q.includes('shrimp') || q.includes('crab') || q.includes('shell')) return answerNutritionQ('allergy');
+            if (q.includes('sodium') || q.includes('salt') || q.includes('bp')) return answerNutritionQ('sodium');
+            if (q.includes('pair') || q.includes('moderat') || q.includes('diet') || q.includes('calorie')) return answerNutritionQ('moderation');
+            if (q.includes('cholesterol') || q.includes('fat') || q.includes('oil')) return answerNutritionQ('cholesterol');
+
+            document.getElementById('nutri-qa-result').innerHTML = `
+                <p class="font-extrabold text-emerald-900">🌿 General Mindful Tip</p>
+                <p class="text-slate-700 leading-relaxed">For "<strong>${q}</strong>", we recommend keeping sauces on the side, pairing crispy bites with fresh greens and water, and booking a quick chat with our referred RND.</p>
+            `;
+        });
+
+        // 5. Branch Switcher
+        function switchHub(hubId) {
+            document.querySelectorAll('.hub-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById('hub-' + hubId).classList.remove('hidden');
+
+            document.querySelectorAll('.hub-tab').forEach(t => {
+                t.classList.remove('bg-emerald-600', 'text-white', 'shadow');
+                t.classList.add('text-slate-600');
+            });
+            const active = document.getElementById('tab-' + hubId);
+            active.classList.remove('text-slate-600');
+            active.classList.add('bg-emerald-600', 'text-white', 'shadow');
+        }
+
+        // 6. Toast Notifications
+        let toastTimer = null;
+        function showToast(title, message, icon = '✅') {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+            document.getElementById('toast-icon').textContent = icon;
+            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(hideToast, 6000);
+        }
+        function hideToast() {
+            document.getElementById('toast').classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        }
+
+        // 7. Partner Dietitian (RND) Booking Form
+        document.getElementById('rnd-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const btn = document.getElementById('rnd-submit-btn');
+            const orig = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = 'Submitting Referral...';
+
+            const name = document.getElementById('rnd-name').value.trim();
+            const mode = document.getElementById('rnd-mode').value;
+            const date = document.getElementById('rnd-date').value;
+
+            await new Promise(r => setTimeout(r, 600));
+            const refId = 'RND-' + Math.floor(100000 + Math.random() * 900000);
+
+            showToast(
+                'Dietitian Referral Booked! (' + refId + ')',
+                `${name}, your ${mode} request for ${date} is logged. Our partner RND will reach out shortly.`,
+                '🩺'
+            );
+
+            this.reset();
+            setDefaultDates();
+            btn.disabled = false;
+            btn.textContent = orig;
+        });
+
+        // 8. Order / Pre-Order Form (Hidden APPS_SCRIPT_URL Integration)
+        document.getElementById('order-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const btn = document.getElementById('ord-submit-btn');
+            const orig = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = 'Confirming Order...';
+
+            const payload = {
+                name: document.getElementById('ord-name').value.trim(),
+                phone: document.getElementById('ord-phone').value.trim(),
+                email: document.getElementById('ord-email').value.trim(),
+                orderType: document.getElementById('ord-type').value,
+                branch: document.getElementById('ord-branch').value,
+                date: document.getElementById('ord-date').value,
+                details: document.getElementById('ord-details').value.trim()
+            };
+
+            try {
+                if (APPS_SCRIPT_URL) {
+                    await fetch(APPS_SCRIPT_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                } else {
+                    await new Promise(r => setTimeout(r, 650));
+                }
+
+                const refId = 'GCB-' + Math.floor(100000 + Math.random() * 900000);
+                showToast(
+                    'Order / Reservation Confirmed! (' + refId + ')',
+                    `Thank you, ${payload.name}! Your ${payload.orderType} at ${payload.branch} (${payload.date}) has been received.`,
+                    '🦀'
+                );
+
+                this.reset();
+                setDefaultDates();
+            } catch (err) {
+                showToast('Submission Error', 'Please try again or double-check your connection.', '⚠️');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = orig;
+            }
+        });
+
+        // 9. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        function setDefaultDates() {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const str = tomorrow.toISOString().split('T')[0];
+            document.getElementById('rnd-date').value = str;
+            document.getElementById('ord-date').value = str;
+        }
+
+        // Initialize
+        window.addEventListener('DOMContentLoaded', () => {
+            renderMenu('all');
+            renderNutrition('all');
+            updateEstimator();
+            setDefaultDates();
+        });
+    </script>
+</body>
+</html>
